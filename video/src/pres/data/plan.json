@@ -34,18 +34,13 @@
    },
    "captions": [
     {
-     "text": "Hey everyone, we are Tarushv,",
+     "text": "Hey everyone, we are Tarushv, Ingrid, Paetyn,",
      "from": 9,
-     "to": 60
+     "to": 89
     },
     {
-     "text": "Ingrid, Paetyn, Vincent, and Zykira,",
-     "from": 60,
-     "to": 125
-    },
-    {
-     "text": "and this is Cadence.",
-     "from": 125,
+     "text": "Vincent, and Zykira, and this is Cadence.",
+     "from": 89,
      "to": 165
     },
     {
@@ -64,13 +59,13 @@
      "to": 350
     },
     {
-     "text": "The agent suggests changes to your",
+     "text": "The agent suggests changes to your calendar,",
      "from": 353,
-     "to": 421
+     "to": 440
     },
     {
-     "text": "calendar, but never makes them by itself.",
-     "from": 421,
+     "text": "but never makes them by itself.",
+     "from": 442,
      "to": 489
     },
     {
@@ -94,14 +89,9 @@
      "to": 714
     },
     {
-     "text": "we're also going to include a short",
+     "text": "we're also going to include a short film.",
      "from": 714,
-     "to": 754
-    },
-    {
-     "text": "film.",
-     "from": 754,
-     "to": 777
+     "to": 768
     },
     {
      "text": "So firstly, Ingrid will start with the problem.",
@@ -248,19 +238,14 @@
      "to": 629
     },
     {
-     "text": "But before we built this,",
+     "text": "But before we built this, before we do",
      "from": 641,
-     "to": 684
+     "to": 735
     },
     {
-     "text": "before we do anything, we had to do some",
-     "from": 684,
-     "to": 781
-    },
-    {
-     "text": "research.",
-     "from": 781,
-     "to": 805
+     "text": "anything, we had to do some research.",
+     "from": 735,
+     "to": 803
     },
     {
      "text": "What we saw was that 102 studies found that",
@@ -303,13 +288,8 @@
      "to": 1572
     },
     {
-     "text": "but it's different for",
+     "text": "but it's different for everyone.",
      "from": 1572,
-     "to": 1598
-    },
-    {
-     "text": "everyone.",
-     "from": 1598,
      "to": 1620
     },
     {
@@ -318,14 +298,9 @@
      "to": 1718
     },
     {
-     "text": "treats your phase as a hint,",
+     "text": "treats your phase as a hint, not a rule.",
      "from": 1718,
-     "to": 1766
-    },
-    {
-     "text": "not a rule.",
-     "from": 1769,
-     "to": 1793
+     "to": 1792
     },
     {
      "text": "For example, you could log you had",
@@ -368,13 +343,8 @@
      "to": 2488
     },
     {
-     "text": "women have 28 day cycles,",
+     "text": "women have 28 day cycles, the norm.",
      "from": 2488,
-     "to": 2578
-    },
-    {
-     "text": "the norm.",
-     "from": 2578,
      "to": 2609
     },
     {
@@ -403,18 +373,13 @@
      "to": 3146
     },
     {
-     "text": "This is why Cadence shows",
+     "text": "This is why Cadence shows predictions",
      "from": 3167,
-     "to": 3258
+     "to": 3286
     },
     {
-     "text": "predictions as ranges,",
-     "from": 3258,
-     "to": 3317
-    },
-    {
-     "text": "not true facts.",
-     "from": 3326,
+     "text": "as ranges, not true facts.",
+     "from": 3286,
      "to": 3373
     },
     {
@@ -433,13 +398,8 @@
      "to": 3736
     },
     {
-     "text": "weeks full of classes, shifts,",
+     "text": "weeks full of classes, shifts, and exams.",
      "from": 3736,
-     "to": 3797
-    },
-    {
-     "text": "and exams.",
-     "from": 3797,
      "to": 3826
     },
     {
@@ -473,13 +433,8 @@
      "to": 4459
     },
     {
-     "text": "works on their calendar,",
+     "text": "works on their calendar, not generic tips.",
      "from": 4468,
-     "to": 4514
-    },
-    {
-     "text": "not generic tips.",
-     "from": 4514,
      "to": 4550
     },
     {
@@ -592,24 +547,19 @@
    },
    "captions": [
     {
-     "text": "Now that we've talked about the problem,",
+     "text": "Now that we've talked about the problem, I'm going",
      "from": 9,
-     "to": 53
+     "to": 63
     },
     {
-     "text": "I'm going to explain the different options we looked",
-     "from": 53,
-     "to": 115
+     "text": "to explain the different options we looked at when",
+     "from": 63,
+     "to": 123
     },
     {
-     "text": "at when deciding what would work best for our",
-     "from": 115,
-     "to": 172
-    },
-    {
-     "text": "project.",
-     "from": 172,
-     "to": 196
+     "text": "deciding what would work best for our project.",
+     "from": 123,
+     "to": 192
     },
     {
      "text": "We looked at four different types of tools.",
@@ -627,13 +577,13 @@
      "to": 470
     },
     {
-     "text": "but they mostly give general tips and can't make",
+     "text": "but they mostly give general tips and can't",
      "from": 470,
-     "to": 574
+     "to": 568
     },
     {
-     "text": "changes to someone's weekly schedule.",
-     "from": 574,
+     "text": "make changes to someone's weekly schedule.",
+     "from": 568,
      "to": 702
     },
     {
@@ -642,13 +592,8 @@
      "to": 780
     },
     {
-     "text": "general chatbot,",
+     "text": "general chatbot, like ChatGPT.",
      "from": 783,
-     "to": 827
-    },
-    {
-     "text": "like ChatGPT.",
-     "from": 827,
      "to": 892
     },
     {
@@ -672,28 +617,28 @@
      "to": 1195
     },
     {
-     "text": "Our third option was AI calendar",
+     "text": "Our third option was AI calendar assist,",
      "from": 1212,
-     "to": 1270
+     "to": 1292
     },
     {
-     "text": "assist, such as Motion or Reclaim.",
-     "from": 1270,
+     "text": "such as Motion or Reclaim.",
+     "from": 1303,
      "to": 1358
     },
     {
-     "text": "These are great at organizing",
+     "text": "These are great at organizing schedules,",
      "from": 1367,
-     "to": 1412
+     "to": 1427
     },
     {
-     "text": "schedules, but they don't know anything",
-     "from": 1412,
-     "to": 1482
+     "text": "but they don't know anything about",
+     "from": 1427,
+     "to": 1487
     },
     {
-     "text": "about your cycle or how you're feeling.",
-     "from": 1482,
+     "text": "your cycle or how you're feeling.",
+     "from": 1487,
      "to": 1533
     },
     {
@@ -722,23 +667,23 @@
      "to": 1996
     },
     {
-     "text": "The downside is that we had to build it",
+     "text": "The downside is that we had to build",
      "from": 1996,
-     "to": 2058
+     "to": 2048
     },
     {
-     "text": "ourselves to make sure it was safe.",
-     "from": 2058,
+     "text": "it ourselves to make sure it was safe.",
+     "from": 2048,
      "to": 2127
     },
     {
-     "text": "Next, we compared all four options based on",
+     "text": "Next, we compared all four options based",
      "from": 2242,
-     "to": 2334
+     "to": 2328
     },
     {
-     "text": "six things that were important to us.",
-     "from": 2334,
+     "text": "on six things that were important to us.",
+     "from": 2328,
      "to": 2387
     },
     {
@@ -747,53 +692,43 @@
      "to": 2510
     },
     {
-     "text": "can work with your weekly schedule,",
+     "text": "can work with your weekly schedule, keep your",
      "from": 2513,
-     "to": 2567
+     "to": 2578
     },
     {
-     "text": "keep your information private, is honest about",
-     "from": 2567,
-     "to": 2702
+     "text": "information private, is honest about evidence, shows",
+     "from": 2578,
+     "to": 2762
     },
     {
-     "text": "evidence, shows how it works, and is affordable and",
-     "from": 2703,
-     "to": 2827
-    },
-    {
-     "text": "easy to use.",
-     "from": 2827,
+     "text": "how it works, and is affordable and easy to use.",
+     "from": 2762,
      "to": 2854
     },
     {
-     "text": "As you can see in the chart,",
+     "text": "As you can see in the chart, each option",
      "from": 2873,
-     "to": 2940
+     "to": 2987
     },
     {
-     "text": "each option has different strengths and",
-     "from": 2969,
-     "to": 3017
+     "text": "has different strengths and weaknesses.",
+     "from": 2987,
+     "to": 3039
     },
     {
-     "text": "weaknesses.",
-     "from": 3017,
-     "to": 3041
-    },
-    {
-     "text": "For example, period trackers are good at",
+     "text": "For example, period trackers are good",
      "from": 3045,
-     "to": 3145
+     "to": 3140
     },
     {
-     "text": "knowing your cycle, but they can really",
-     "from": 3145,
-     "to": 3210
+     "text": "at knowing your cycle, but they can",
+     "from": 3140,
+     "to": 3193
     },
     {
-     "text": "do anything with your schedule.",
-     "from": 3210,
+     "text": "really do anything with your schedule.",
+     "from": 3193,
      "to": 3291
     },
     {
@@ -832,14 +767,9 @@
      "to": 3998
     },
     {
-     "text": "we had to decide which one actually met our",
+     "text": "we had to decide which one actually met our needs.",
      "from": 3998,
-     "to": 4096
-    },
-    {
-     "text": "needs.",
-     "from": 4096,
-     "to": 4117
+     "to": 4112
     },
     {
      "text": "We started by asking if the tools could",
@@ -872,13 +802,13 @@
      "to": 4504
     },
     {
-     "text": "Finally, we looked at whether the tools can",
+     "text": "Finally, we looked at whether the tools",
      "from": 4516,
-     "to": 4595
+     "to": 4581
     },
     {
-     "text": "keep information private but honest.",
-     "from": 4595,
+     "text": "can keep information private but honest.",
+     "from": 4581,
      "to": 4673
     },
     {
@@ -902,13 +832,13 @@
      "to": 4913
     },
     {
-     "text": "Because of that, we decided the best choice was to",
+     "text": "Because of that, we decided the best choice was",
      "from": 4919,
-     "to": 5009
+     "to": 5005
     },
     {
-     "text": "build our own that incorporated all of those.",
-     "from": 5009,
+     "text": "to build our own that incorporated all of those.",
+     "from": 5005,
      "to": 5180
     },
     {
@@ -1189,18 +1119,18 @@
      "to": 1358
     },
     {
-     "text": "So a normal chatbot can only answer with like",
+     "text": "So a normal chatbot can only answer with",
      "from": 1390,
-     "to": 1517
+     "to": 1505
     },
     {
-     "text": "text and it can't look up anything or change",
-     "from": 1517,
-     "to": 1621
+     "text": "like text and it can't look up anything or",
+     "from": 1510,
+     "to": 1609
     },
     {
-     "text": "anything and an agent works in a loop.",
-     "from": 1621,
+     "text": "change anything and an agent works in a loop.",
+     "from": 1612,
      "to": 1719
     },
     {
@@ -1254,33 +1184,33 @@
      "to": 2682
     },
     {
-     "text": "For example, if your Wednesday is likely around day",
+     "text": "For example, if your Wednesday is likely around",
      "from": 2698,
-     "to": 2778
+     "to": 2773
     },
     {
-     "text": "27 and like you've already logged low energy and",
-     "from": 2778,
-     "to": 2891
+     "text": "day 27 and like you've already logged low energy",
+     "from": 2773,
+     "to": 2888
     },
     {
-     "text": "headaches, like it might suggest like swapping like",
-     "from": 2891,
-     "to": 3013
+     "text": "and headaches, like it might suggest like swapping",
+     "from": 2888,
+     "to": 2995
     },
     {
-     "text": "a HIIT workout for like an easy walk.",
-     "from": 3027,
+     "text": "like a HIIT workout for like an easy walk.",
+     "from": 2998,
      "to": 3114
     },
     {
-     "text": "And whether you still do like the HIIT workout is",
+     "text": "And whether you still do like the HIIT workout",
      "from": 3128,
-     "to": 3218
+     "to": 3202
     },
     {
-     "text": "up to you, like you can approve or decline it.",
-     "from": 3218,
+     "text": "is up to you, like you can approve or decline it.",
+     "from": 3210,
      "to": 3319
     },
     {
@@ -1299,13 +1229,13 @@
      "to": 3587
     },
     {
-     "text": "like your classes and your exams and like the",
+     "text": "like your classes and your exams and like",
      "from": 3587,
-     "to": 3677
+     "to": 3668
     },
     {
-     "text": "deadlines can, they can't be moved.",
-     "from": 3677,
+     "text": "the deadlines can, they can't be moved.",
+     "from": 3673,
      "to": 3747
     },
     {
@@ -1319,18 +1249,13 @@
      "to": 4032
     },
     {
-     "text": "through the Claude Agent SDK,",
+     "text": "through the Claude Agent SDK, the app is built",
      "from": 4037,
-     "to": 4105
+     "to": 4143
     },
     {
-     "text": "the app is built with React and Vite,",
-     "from": 4116,
-     "to": 4184
-    },
-    {
-     "text": "and that runs locally.",
-     "from": 4200,
+     "text": "with React and Vite, and that runs locally.",
+     "from": 4143,
      "to": 4249
     },
     {
@@ -1588,19 +1513,14 @@
      "to": 517
     },
     {
-     "text": "imply that a phase lowers ability,",
+     "text": "imply that a phase lowers ability, focus,",
      "from": 517,
-     "to": 575
+     "to": 590
     },
     {
-     "text": "focus, memory, judgment, or decision",
-     "from": 575,
-     "to": 637
-    },
-    {
-     "text": "quality.",
-     "from": 637,
-     "to": 661
+     "text": "memory, judgment, or decision quality.",
+     "from": 590,
+     "to": 656
     },
     {
      "text": "Privacy.",
@@ -1658,34 +1578,29 @@
      "to": 1236
     },
     {
-     "text": "calls through your own Claude code",
+     "text": "calls through your own Claude code login.",
      "from": 1236,
-     "to": 1294
+     "to": 1314
     },
     {
-     "text": "login.",
-     "from": 1294,
-     "to": 1318
-    },
-    {
-     "text": "This matters because in 2021, the period tracker Flo",
+     "text": "This matters because in 2021,",
      "from": 1325,
-     "to": 1430
+     "to": 1387
     },
     {
-     "text": "settled FTC charges that it shared users' health",
-     "from": 1435,
-     "to": 1521
+     "text": "the period tracker Flo settled FTC charges",
+     "from": 1387,
+     "to": 1479
     },
     {
-     "text": "data with Facebook and Google after promising",
-     "from": 1521,
-     "to": 1583
+     "text": "that it shared users' health data with",
+     "from": 1479,
+     "to": 1534
     },
     {
-     "text": "privacy.",
-     "from": 1583,
-     "to": 1607
+     "text": "Facebook and Google after promising privacy.",
+     "from": 1534,
+     "to": 1604
     },
     {
      "text": "Medical safety.",
@@ -1713,13 +1628,13 @@
      "to": 1914
     },
     {
-     "text": "Pain that makes you miss class or",
+     "text": "Pain that makes you miss class",
      "from": 1921,
-     "to": 1972
+     "to": 1968
     },
     {
-     "text": "that pain relief doesn't help.",
-     "from": 1972,
+     "text": "or that pain relief doesn't help.",
+     "from": 1968,
      "to": 2021
     },
     {
@@ -1763,14 +1678,9 @@
      "to": 2497
     },
     {
-     "text": "it'll point to urgent care right",
+     "text": "it'll point to urgent care right away.",
      "from": 2497,
-     "to": 2546
-    },
-    {
-     "text": "away.",
-     "from": 2546,
-     "to": 2567
+     "to": 2560
     },
     {
      "text": "Thoughts of self-harm,",
@@ -1778,23 +1688,13 @@
      "to": 2597
     },
     {
-     "text": "it points to the 988 crisis",
+     "text": "it points to the 988 crisis line.",
      "from": 2597,
-     "to": 2650
-    },
-    {
-     "text": "line.",
-     "from": 2650,
      "to": 2659
     },
     {
-     "text": "These are all just estimates,",
+     "text": "These are all just estimates, not facts.",
      "from": 2659,
-     "to": 2701
-    },
-    {
-     "text": "not facts.",
-     "from": 2701,
      "to": 2728
     },
     {
@@ -1808,14 +1708,9 @@
      "to": 2872
     },
     {
-     "text": "range widens when it knows",
+     "text": "range widens when it knows less.",
      "from": 2872,
-     "to": 2921
-    },
-    {
-     "text": "less.",
-     "from": 2921,
-     "to": 2938
+     "to": 2937
     },
     {
      "text": "Never use this for birth control",
@@ -1843,33 +1738,28 @@
      "to": 3189
     },
     {
-     "text": "People with irregular cycles,",
+     "text": "People with irregular cycles, people on hormonal",
      "from": 3197,
-     "to": 3251
+     "to": 3292
     },
     {
-     "text": "people on hormonal birth control,",
-     "from": 3263,
-     "to": 3319
+     "text": "birth control, conditions like PCOS, and people",
+     "from": 3292,
+     "to": 3393
     },
     {
-     "text": "conditions like PCOS, and people who menstruate",
-     "from": 3323,
-     "to": 3415
-    },
-    {
-     "text": "but don't identify as women.",
-     "from": 3415,
+     "text": "who menstruate but don't identify as women.",
+     "from": 3393,
      "to": 3459
     },
     {
-     "text": "Cadence plans from each person's own logs",
+     "text": "Cadence plans from each person's own logs first,",
      "from": 3459,
-     "to": 3522
+     "to": 3534
     },
     {
-     "text": "first, so a wrong phase hint matters less.",
-     "from": 3522,
+     "text": "so a wrong phase hint matters less.",
+     "from": 3534,
      "to": 3597
     },
     {
@@ -1928,14 +1818,9 @@
      "to": 4460
     },
     {
-     "text": "Well supported, mixed,",
+     "text": "Well supported, mixed, or weak.",
      "from": 4460,
-     "to": 4492
-    },
-    {
-     "text": "or weak.",
-     "from": 4492,
-     "to": 4515
+     "to": 4510
     },
     {
      "text": "Each claim on the learn screen links to its source.",
@@ -2110,14 +1995,9 @@
    },
    "captions": [
     {
-     "text": "Thanks,",
+     "text": "Thanks, Zykira.",
      "from": 9,
-     "to": 15
-    },
-    {
-     "text": "Zykira.",
-     "from": 15,
-     "to": 39
+     "to": 34
     },
     {
      "text": "To wrap up, here's what building this taught us.",
@@ -2185,13 +2065,13 @@
      "to": 832
     },
     {
-     "text": "We started out believing in cycle",
+     "text": "We started out believing in cycle syncing,",
      "from": 838,
-     "to": 880
+     "to": 895
     },
     {
-     "text": "syncing, and it was in our proposal.",
-     "from": 880,
+     "text": "and it was in our proposal.",
+     "from": 895,
      "to": 934
     },
     {
@@ -2220,23 +2100,18 @@
      "to": 1116
     },
     {
-     "text": "but it made the project",
+     "text": "but it made the project better.",
      "from": 1116,
-     "to": 1150
-    },
-    {
-     "text": "better.",
-     "from": 1150,
      "to": 1162
     },
     {
-     "text": "Cadence is now honest about what's",
+     "text": "Cadence is now honest about what's known,",
      "from": 1162,
-     "to": 1216
+     "to": 1228
     },
     {
-     "text": "known, and doesn't repeat a stereotype.",
-     "from": 1216,
+     "text": "and doesn't repeat a stereotype.",
+     "from": 1228,
      "to": 1275
     },
     {
@@ -2245,33 +2120,28 @@
      "to": 1348
     },
     {
-     "text": "The first was why the same question gets a",
+     "text": "The first was why the same question gets a different",
      "from": 1348,
-     "to": 1409
+     "to": 1418
     },
     {
-     "text": "different answer each time, And the answer to that",
-     "from": 1409,
-     "to": 1491
+     "text": "answer each time, and the answer to that is that",
+     "from": 1418,
+     "to": 1513
     },
     {
-     "text": "is that the models we're using,",
-     "from": 1497,
-     "to": 1550
+     "text": "the models we're using, LLMs, are non-deterministic,",
+     "from": 1513,
+     "to": 1626
     },
     {
-     "text": "LLMs, are non-deterministic, which means that every",
-     "from": 1558,
-     "to": 1669
+     "text": "which means that every time they get out a",
+     "from": 1626,
+     "to": 1698
     },
     {
-     "text": "time they get out a new response,",
-     "from": 1669,
-     "to": 1723
-    },
-    {
-     "text": "it's going to be different.",
-     "from": 1723,
+     "text": "new response, it's going to be different.",
+     "from": 1698,
      "to": 1783
     },
     {
@@ -2310,13 +2180,13 @@
      "to": 2255
     },
     {
-     "text": "do, which means most of the design turned out to be",
+     "text": "do, which means most of the design turned out to",
      "from": 2255,
-     "to": 2327
+     "to": 2323
     },
     {
-     "text": "limits, which is what you want when dealing with",
-     "from": 2327,
+     "text": "be limits, which is what you want when dealing with",
+     "from": 2323,
      "to": 2396
     },
     {
@@ -2375,18 +2245,13 @@
      "to": 3103
     },
     {
-     "text": "We built Cadence based off research,",
+     "text": "We built Cadence based off research, but we still",
      "from": 3108,
-     "to": 3171
+     "to": 3183
     },
     {
-     "text": "but we still haven't tested whether Cadence itself",
-     "from": 3171,
-     "to": 3247
-    },
-    {
-     "text": "helps.",
-     "from": 3247,
+     "text": "haven't tested whether Cadence itself helps.",
+     "from": 3183,
      "to": 3260
     },
     {
@@ -2425,18 +2290,13 @@
      "to": 3820
     },
     {
-     "text": "Three, good AI suggests and you decide,",
+     "text": "Three, good AI suggests and you decide, especially",
      "from": 3820,
-     "to": 3896
+     "to": 3908
     },
     {
-     "text": "especially with something as personal as your",
-     "from": 3896,
-     "to": 3961
-    },
-    {
-     "text": "health.",
-     "from": 3961,
+     "text": "with something as personal as your health.",
+     "from": 3908,
      "to": 3969
     },
     {
@@ -2445,13 +2305,13 @@
      "to": 4012
     },
     {
-     "text": "The code is on GitHub at the link on screen if",
+     "text": "The code is on GitHub at the link on screen",
      "from": 4015,
-     "to": 4084
+     "to": 4082
     },
     {
-     "text": "you want to try or modify Cadence yourself.",
-     "from": 4084,
+     "text": "if you want to try or modify Cadence yourself.",
+     "from": 4082,
      "to": 4174
     },
     {

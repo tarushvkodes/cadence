@@ -35,6 +35,7 @@ const FIXES: Record<SpeakerId, [heard: string, said: string][]> = {
     ['Kadence.', 'Cadence.'],
     ['Thanks, Akira.', 'Thanks, Zykira.'],
     ['Three good AI', 'Three, good AI'],
+    ['each time, And the answer', 'each time, and the answer'],
   ],
   ingrid: [
     ['Payton Puth,', 'Paetyn Puff,'],

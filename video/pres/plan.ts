@@ -93,33 +93,62 @@ function keep(speaker: SpeakerId, from: number, to: number): [number, number][] 
   return out;
 }
 
-/** Splits words into caption cards of even length that break after punctuation where they can. */
+/**
+ * Splits each sentence into as few caption cards as fit, of even length, preferring breaks after
+ * commas and never leaving one or two words alone on a card.
+ */
+function split(sentence: Word[]): Word[][] {
+  const text = (i: number, j: number) => sentence.slice(i, j).map((w) => w.w).join(' ');
+  const total = text(0, sentence.length).length;
+  const fewest = Math.max(1, Math.ceil(total / MAX_CHARS));
+  let best: { c: number; cuts: number[] } = { c: Infinity, cuts: [] };
+  for (const n of [fewest, fewest + 1]) {
+    if (n > sentence.length) continue;
+    const target = total / n;
+    const cost = (i: number, j: number) => {
+      const L = text(i, j).length;
+      const orphan = j - i < 3 && sentence.length >= 3 ? 5000 : 0;
+      return (L > MAX_CHARS ? 1e6 : 0) + orphan + (L - target) ** 2 - (/[,;:]$/.test(sentence[j - 1]?.w ?? '') ? 150 : 0);
+    };
+    // dp[k][j]: cheapest split of the first j words into k cards.
+    const dp: { c: number; from: number }[][] = [[{ c: 0, from: 0 }]];
+    for (let k = 1; k <= n; k++) {
+      dp[k] = [];
+      for (let j = 1; j <= sentence.length; j++) {
+        let pick = { c: Infinity, from: 0 };
+        for (let i = k - 1; i < j; i++) {
+          const prev = dp[k - 1]?.[i];
+          if (!prev || !Number.isFinite(prev.c)) continue;
+          const c = prev.c + cost(i, j);
+          if (c < pick.c) pick = { c, from: i };
+        }
+        (dp[k] as { c: number; from: number }[])[j] = pick;
+      }
+    }
+    const end = dp[n]?.[sentence.length];
+    if (!end || end.c + (n - fewest) * 400 >= best.c) continue;
+    const cuts: number[] = [];
+    let j = sentence.length;
+    for (let k = n; k > 0; k--) {
+      cuts.unshift(j);
+      j = dp[k]?.[j]?.from ?? 0;
+    }
+    best = { c: end.c + (n - fewest) * 400, cuts };
+  }
+  return best.cuts.map((e, i) => sentence.slice(i ? best.cuts[i - 1] : 0, e));
+}
+
 function cards(ws: Word[]): Word[][] {
   const out: Word[][] = [];
   let sentence: Word[] = [];
-  const flush = () => {
-    if (!sentence.length) return;
-    const total = sentence.map((w) => w.w).join(' ').length;
-    const n = Math.max(1, Math.ceil(total / MAX_CHARS));
-    const target = total / n;
-    let card: Word[] = [];
-    for (const w of sentence) {
-      const len = [...card, w].map((x) => x.w).join(' ').length;
-      const soft = /[,;:]$/.test(card.at(-1)?.w ?? '');
-      if (card.length && (len > MAX_CHARS || (n > 1 && len > target * 1.08) || (soft && len > target * 0.75))) {
-        out.push(card);
-        card = [];
-      }
-      card.push(w);
-    }
-    out.push(card);
-    sentence = [];
-  };
   for (const w of ws) {
     sentence.push(w);
-    if (/[.?!]$/.test(w.w)) flush();
+    if (/[.?!]$/.test(w.w)) {
+      out.push(...split(sentence));
+      sentence = [];
+    }
   }
-  flush();
+  if (sentence.length) out.push(...split(sentence));
   return out;
 }
 
