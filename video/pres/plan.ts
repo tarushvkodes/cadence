@@ -17,6 +17,8 @@ import { SOURCES } from '../../deck/lib/sources.mjs';
 export const FPS = 30;
 const PAUSE_MIN = 0.75;
 const PAUSE_KEEP = 0.4;
+/** How far above the quietest tenth of a span still counts as silence. */
+const QUIET_DB = 15;
 const LEAD = 0.3;
 const TAIL = 0.6;
 const MAX_CHARS = 52;
@@ -48,9 +50,9 @@ function find(ws: Word[], phrase: string, from = 0, to = Infinity): { s: number;
   throw new Error(`cue not found between ${from.toFixed(1)}s and ${to.toFixed(1)}s: "${phrase}"`);
 }
 
-/** Loudness of a clip's audio in 10 ms frames, in dB. */
+/** Loudness of a clip's speech band (300 Hz to 3.4 kHz) in 10 ms frames, in dB, so room hum never sets the floor. */
 function envelope(speaker: SpeakerId): number[] {
-  const pcm = execFileSync('ffmpeg', ['-loglevel', 'error', '-i', here(`../public/pres/${speaker}.mp4`), '-f', 's16le', '-ac', '1', '-ar', '16000', '-'], { maxBuffer: 1 << 30 });
+  const pcm = execFileSync('ffmpeg', ['-loglevel', 'error', '-i', here(`../public/pres/${speaker}.mp4`), '-af', 'highpass=f=300,lowpass=f=3400', '-f', 's16le', '-ac', '1', '-ar', '16000', '-'], { maxBuffer: 1 << 30 });
   const per = 160;
   const out: number[] = [];
   for (let i = 0; i + per <= pcm.length / 2; i += per) {
@@ -64,27 +66,39 @@ function envelope(speaker: SpeakerId): number[] {
 const envelopes = new Map<SpeakerId, number[]>();
 const env = (s: SpeakerId) => envelopes.get(s) ?? (envelopes.set(s, envelope(s)), envelopes.get(s) as number[]);
 
-/** Spans of [from, to] to keep: everything but the middle of each long, quiet, wordless pause. */
+/**
+ * Spans of [from, to] to keep: everything but the middle of each long pause. A pause is a run of
+ * quiet audio with no word starting in it, so a soft word splits a quiet run instead of hiding in it.
+ */
 function keep(speaker: SpeakerId, from: number, to: number): [number, number][] {
   const e = env(speaker);
   const a = Math.floor(from * 100);
   const b = Math.min(e.length - 1, Math.ceil(to * 100));
   const span = e.slice(a, b).sort((x, y) => x - y);
-  const quiet = (span[Math.floor(span.length * 0.1)] as number) + 12;
+  const quiet = (span[Math.floor(span.length * 0.1)] as number) + QUIET_DB;
   const ws = words[speaker];
-  const spoken = (s: number, t: number) => ws.some((w) => w.s > s && w.s < t);
+  const silent = e.map((v) => v < quiet);
+  for (const w of ws) {
+    for (let i = Math.round(w.s * 100) - 2; i <= Math.round(w.s * 100) + 2; i++) silent[i] = false;
+  }
   const out: [number, number][] = [];
   let start = from;
   let run = -1;
   for (let i = a; i <= b; i++) {
-    const q = i < b && (e[i] as number) < quiet;
+    const q = i < b && silent[i] === true;
     if (q && run < 0) run = i;
     if (!q && run >= 0) {
       const s = run / 100;
       const t = i / 100;
-      if (t - s >= PAUSE_MIN && s > from + 0.2 && t < to - 0.2 && !spoken(s + 0.15, t - 0.15)) {
-        out.push([start, s + PAUSE_KEEP * 0.55]);
-        start = t - PAUSE_KEEP * 0.45;
+      // Never cut into a word: clear the last word's end and the next word's start. A CTC span over
+      // a second long is a word stretched across the pause after it, so its end is capped.
+      const lastEnd = Math.max(0, ...ws.filter((w) => w.s < t).map((w) => Math.min(w.e, w.s + 1)));
+      const nextStart = ws.find((w) => w.s >= s)?.s ?? Infinity;
+      const cutFrom = Math.max(s + PAUSE_KEEP * 0.55, lastEnd + 0.12);
+      const cutTo = Math.min(t - PAUSE_KEEP * 0.45, nextStart - 0.2);
+      if (t - s >= PAUSE_MIN && s > from + 0.2 && t < to - 0.2 && cutTo - cutFrom >= 0.2) {
+        out.push([start, cutFrom]);
+        start = cutTo;
       }
       run = -1;
     }

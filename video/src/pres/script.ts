@@ -96,7 +96,7 @@ export const PARTS: Part[] = [
     fullUntil: "So here's the plan.",
     beats: [
       { cue: 'Hey everyone', slide: { kind: 'cover' } },
-      { cue: "So here's the plan.", slide: { kind: 'agenda', title: '6 parts, about 18 minutes', note: { cue: 'short film', text: 'The demo includes a short film.' } } },
+      { cue: "So here's the plan.", slide: { kind: 'agenda', title: '6 parts, about 19 minutes', note: { cue: 'short film', text: 'The demo includes a short film.' } } },
     ],
   },
   {

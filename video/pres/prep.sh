@@ -11,8 +11,14 @@ crop() {
     *) echo "null" ;;
   esac
 }
+# Vincent's room hums at about 100 Hz with a harmonic near 213 Hz; narrow notches take it out.
+hum() {
+  case "$1" in
+    vincent) echo ",equalizer=f=97:t=h:w=8:g=-18,equalizer=f=103.5:t=h:w=8:g=-18,equalizer=f=136:t=h:w=8:g=-10,equalizer=f=213:t=h:w=10:g=-14" ;;
+  esac
+}
 for id in ${@:-tarushv ingrid paetyn vincent zykira}; do
-  AF="highpass=f=80,afftdn=nr=10:nf=-45"
+  AF="highpass=f=80$(hum $id),afftdn=nr=10:nf=-45"
   M=$(ffmpeg -hide_banner -i raw/$id.src -map 0:a:0 -af "$AF,loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json" -f null - 2>&1 | sed -n '/^{/,/^}/p')
   v() { echo "$M" | sed -n "s/.*\"$1\" : \"\(.*\)\".*/\1/p"; }
   LN="loudnorm=I=-16:TP=-1.5:LRA=11:measured_I=$(v input_i):measured_TP=$(v input_tp):measured_LRA=$(v input_lra):measured_thresh=$(v input_thresh):offset=$(v target_offset):linear=true"
