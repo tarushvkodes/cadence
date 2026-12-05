@@ -1,0 +1,2533 @@
+{
+ "fps": 30,
+ "total": 34215,
+ "parts": [
+  {
+   "id": "intro",
+   "kind": "talk",
+   "from": 0,
+   "dur": 864,
+   "segments": [
+    {
+     "srcFrom": 4.805000000000001,
+     "srcTo": 17.68,
+     "at": 0,
+     "rate": 1
+    },
+    {
+     "srcFrom": 18.79,
+     "srcTo": 20.5,
+     "at": 12.875,
+     "rate": 1
+    },
+    {
+     "srcFrom": 21.11,
+     "srcTo": 35.337,
+     "at": 14.585,
+     "rate": 1
+    }
+   ],
+   "cues": {
+    "So here's the plan.": 539,
+    "Hey everyone": 9,
+    "short film": 747
+   },
+   "captions": [
+    {
+     "text": "Hey everyone, we are Tarushv,",
+     "from": 9,
+     "to": 60
+    },
+    {
+     "text": "Ingrid, Paetyn, Vincent, and Zykira,",
+     "from": 60,
+     "to": 125
+    },
+    {
+     "text": "and this is Cadence.",
+     "from": 125,
+     "to": 165
+    },
+    {
+     "text": "It's a week planner with an AI agent inside.",
+     "from": 167,
+     "to": 244
+    },
+    {
+     "text": "It helps you plan your week around how",
+     "from": 244,
+     "to": 290
+    },
+    {
+     "text": "you actually feel across your cycle.",
+     "from": 290,
+     "to": 350
+    },
+    {
+     "text": "The agent suggests changes to your",
+     "from": 353,
+     "to": 421
+    },
+    {
+     "text": "calendar, but never makes them by itself.",
+     "from": 421,
+     "to": 489
+    },
+    {
+     "text": "You're the one who decides.",
+     "from": 493,
+     "to": 532
+    },
+    {
+     "text": "So here's the plan.",
+     "from": 539,
+     "to": 566
+    },
+    {
+     "text": "We've got 6 parts to cover,",
+     "from": 569,
+     "to": 615
+    },
+    {
+     "text": "about 18 minutes, and during our demo,",
+     "from": 619,
+     "to": 714
+    },
+    {
+     "text": "we're also going to include a short",
+     "from": 714,
+     "to": 754
+    },
+    {
+     "text": "film.",
+     "from": 754,
+     "to": 777
+    },
+    {
+     "text": "So firstly, Ingrid will start with the problem.",
+     "from": 777,
+     "to": 855
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "kind": "talk",
+   "from": 864,
+   "dur": 5604,
+   "segments": [
+    {
+     "srcFrom": 28.092,
+     "srcTo": 33.12,
+     "at": 0,
+     "rate": 1
+    },
+    {
+     "srcFrom": 33.53,
+     "srcTo": 55.48,
+     "at": 5.027999999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 56.44,
+     "srcTo": 66.7,
+     "at": 26.977999999999994,
+     "rate": 1
+    },
+    {
+     "srcFrom": 67.08,
+     "srcTo": 75.58,
+     "at": 37.238,
+     "rate": 1
+    },
+    {
+     "srcFrom": 76.05999999999999,
+     "srcTo": 97.85,
+     "at": 45.738,
+     "rate": 1
+    },
+    {
+     "srcFrom": 98.46,
+     "srcTo": 105.67,
+     "at": 67.528,
+     "rate": 1
+    },
+    {
+     "srcFrom": 106.19,
+     "srcTo": 136.35,
+     "at": 74.73800000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 136.84,
+     "srcTo": 144.57,
+     "at": 104.89800000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 145.04999999999998,
+     "srcTo": 206.77,
+     "at": 112.628,
+     "rate": 1
+    },
+    {
+     "srcFrom": 207.16,
+     "srcTo": 219.623,
+     "at": 174.348,
+     "rate": 1
+    }
+   ],
+   "cues": {
+    "First, the problem.": 9,
+    "The idea we started with": 178,
+    "popular idea online": 441,
+    "we had to do some research": 760,
+    "What we saw was": 833,
+    "102 studies": 872,
+    "However, up to 75%": 1133,
+    "So we changed the premise.": 1379,
+    "How you feel can change": 1537,
+    "For example,": 1806,
+    "It suggests.": 2182,
+    "Cycles vary more than apps assume.": 2293,
+    "Many period tracking apps": 2381,
+    "However, only 13%": 2617,
+    "Because of this, 8 to 21%": 2862,
+    "This is why Cadence shows predictions": 3167,
+    "So who is this app for": 3392,
+    "for women 17 to 25": 3574,
+    "mostly be students": 3680,
+    "comfortable chatbots": 3849,
+    "There are six things": 4000,
+    "One, that the system": 4115,
+    "Second, plans their real week": 4384,
+    "Third, keep data private": 4562,
+    "Fourth, honest about evidence": 4874,
+    "Five, shows it works": 5152,
+    "And sixth": 5348
+   },
+   "captions": [
+    {
+     "text": "First, the problem.",
+     "from": 9,
+     "to": 46
+    },
+    {
+     "text": "What are we trying to solve and who is it for?",
+     "from": 55,
+     "to": 124
+    },
+    {
+     "text": "The idea we started with was a guide",
+     "from": 178,
+     "to": 272
+    },
+    {
+     "text": "for women on how to sync daily habits",
+     "from": 272,
+     "to": 341
+    },
+    {
+     "text": "to phases of their hormonal cycle.",
+     "from": 341,
+     "to": 412
+    },
+    {
+     "text": "It's a popular idea online.",
+     "from": 433,
+     "to": 483
+    },
+    {
+     "text": "Our proposal assumed your phase changes",
+     "from": 495,
+     "to": 572
+    },
+    {
+     "text": "on how well you think and perform.",
+     "from": 572,
+     "to": 629
+    },
+    {
+     "text": "But before we built this,",
+     "from": 641,
+     "to": 684
+    },
+    {
+     "text": "before we do anything, we had to do some",
+     "from": 684,
+     "to": 781
+    },
+    {
+     "text": "research.",
+     "from": 781,
+     "to": 805
+    },
+    {
+     "text": "What we saw was that 102 studies found that",
+     "from": 833,
+     "to": 924
+    },
+    {
+     "text": "there was no measurable changes in thinking,",
+     "from": 924,
+     "to": 1039
+    },
+    {
+     "text": "memory, or focus across the cycle.",
+     "from": 1041,
+     "to": 1115
+    },
+    {
+     "text": "However, up to 75% of women reported",
+     "from": 1133,
+     "to": 1252
+    },
+    {
+     "text": "at least one premenstrual symptom.",
+     "from": 1252,
+     "to": 1330
+    },
+    {
+     "text": "So we changed the premise.",
+     "from": 1379,
+     "to": 1431
+    },
+    {
+     "text": "Your phase doesn't change what you're capable of.",
+     "from": 1442,
+     "to": 1513
+    },
+    {
+     "text": "How you feel can change,",
+     "from": 1537,
+     "to": 1572
+    },
+    {
+     "text": "but it's different for",
+     "from": 1572,
+     "to": 1598
+    },
+    {
+     "text": "everyone.",
+     "from": 1598,
+     "to": 1620
+    },
+    {
+     "text": "So Cadence plans around what you log and",
+     "from": 1620,
+     "to": 1718
+    },
+    {
+     "text": "treats your phase as a hint,",
+     "from": 1718,
+     "to": 1766
+    },
+    {
+     "text": "not a rule.",
+     "from": 1769,
+     "to": 1793
+    },
+    {
+     "text": "For example, you could log you had",
+     "from": 1806,
+     "to": 1868
+    },
+    {
+     "text": "some cramps or maybe some low energy.",
+     "from": 1868,
+     "to": 1934
+    },
+    {
+     "text": "The Cadence app will suggest things",
+     "from": 1948,
+     "to": 2043
+    },
+    {
+     "text": "like a heat pad or maybe some time off,",
+     "from": 2043,
+     "to": 2120
+    },
+    {
+     "text": "but it does not make you do this.",
+     "from": 2120,
+     "to": 2181
+    },
+    {
+     "text": "It suggests.",
+     "from": 2182,
+     "to": 2212
+    },
+    {
+     "text": "Cycles vary more than apps assume.",
+     "from": 2293,
+     "to": 2368
+    },
+    {
+     "text": "Many period tracking apps assume that",
+     "from": 2381,
+     "to": 2488
+    },
+    {
+     "text": "women have 28 day cycles,",
+     "from": 2488,
+     "to": 2578
+    },
+    {
+     "text": "the norm.",
+     "from": 2578,
+     "to": 2609
+    },
+    {
+     "text": "However, only 13% of women's",
+     "from": 2617,
+     "to": 2742
+    },
+    {
+     "text": "cycles are actually 28 days long.",
+     "from": 2742,
+     "to": 2818
+    },
+    {
+     "text": "Because of this, 8 to 21% of period",
+     "from": 2862,
+     "to": 2966
+    },
+    {
+     "text": "tracking apps are not accurate because",
+     "from": 2966,
+     "to": 3074
+    },
+    {
+     "text": "they use this calendar-based system.",
+     "from": 3074,
+     "to": 3146
+    },
+    {
+     "text": "This is why Cadence shows",
+     "from": 3167,
+     "to": 3258
+    },
+    {
+     "text": "predictions as ranges,",
+     "from": 3258,
+     "to": 3317
+    },
+    {
+     "text": "not true facts.",
+     "from": 3326,
+     "to": 3373
+    },
+    {
+     "text": "So who is this app for and why do they need it?",
+     "from": 3392,
+     "to": 3502
+    },
+    {
+     "text": "We are projecting this app to be for women 17 to 25.",
+     "from": 3529,
+     "to": 3644
+    },
+    {
+     "text": "These women will mostly be students with",
+     "from": 3662,
+     "to": 3736
+    },
+    {
+     "text": "weeks full of classes, shifts,",
+     "from": 3736,
+     "to": 3797
+    },
+    {
+     "text": "and exams.",
+     "from": 3797,
+     "to": 3826
+    },
+    {
+     "text": "They will be comfortable chatbots and basic",
+     "from": 3838,
+     "to": 3904
+    },
+    {
+     "text": "prompting since they've used AI before.",
+     "from": 3904,
+     "to": 3968
+    },
+    {
+     "text": "There are six things that they find important.",
+     "from": 4000,
+     "to": 4086
+    },
+    {
+     "text": "One, that the system, AI system app knows them.",
+     "from": 4115,
+     "to": 4278
+    },
+    {
+     "text": "A plan built on how they actually feel.",
+     "from": 4281,
+     "to": 4369
+    },
+    {
+     "text": "Second, plans their real week,",
+     "from": 4384,
+     "to": 4459
+    },
+    {
+     "text": "works on their calendar,",
+     "from": 4468,
+     "to": 4514
+    },
+    {
+     "text": "not generic tips.",
+     "from": 4514,
+     "to": 4550
+    },
+    {
+     "text": "Third, keep data private.",
+     "from": 4562,
+     "to": 4634
+    },
+    {
+     "text": "Cycle data is health data.",
+     "from": 4636,
+     "to": 4693
+    },
+    {
+     "text": "So no data will be given to other people.",
+     "from": 4699,
+     "to": 4807
+    },
+    {
+     "text": "It's all will be encrypted.",
+     "from": 4808,
+     "to": 4860
+    },
+    {
+     "text": "Fourth, honest about evidence.",
+     "from": 4874,
+     "to": 4961
+    },
+    {
+     "text": "Clear about what does and what doesn't",
+     "from": 4967,
+     "to": 5048
+    },
+    {
+     "text": "work since this is an exact science.",
+     "from": 5048,
+     "to": 5134
+    },
+    {
+     "text": "Five, shows it works.",
+     "from": 5152,
+     "to": 5224
+    },
+    {
+     "text": "They can see what the AI did and why.",
+     "from": 5246,
+     "to": 5324
+    },
+    {
+     "text": "And sixth, last but certainly not least,",
+     "from": 5348,
+     "to": 5455
+    },
+    {
+     "text": "the cost and also how easy it is to use.",
+     "from": 5467,
+     "to": 5595
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "kind": "talk",
+   "from": 6468,
+   "dur": 5354,
+   "segments": [
+    {
+     "srcFrom": 1.142,
+     "srcTo": 129.32,
+     "at": 0,
+     "rate": 1
+    },
+    {
+     "srcFrom": 129.72,
+     "srcTo": 157.74,
+     "at": 128.178,
+     "rate": 1
+    },
+    {
+     "srcFrom": 158.34,
+     "srcTo": 180.6,
+     "at": 156.198,
+     "rate": 1
+    }
+   ],
+   "cues": {
+    "Now that we've talked about the problem": 9,
+    "We looked at four different types": 261,
+    "The first was period tracking apps": 321,
+    "The second option": 709,
+    "Our third option": 1212,
+    "Our final option": 1534,
+    "our favorite option": 1808,
+    "Next, we compared all four": 2242,
+    "understood how you feel": 2465,
+    "work with your weekly schedule": 2520,
+    "keep your information private": 2567,
+    "honest about evidence": 2643,
+    "shows how it works": 2754,
+    "affordable and easy to use": 2806,
+    "Our custom agent performed the best": 3477,
+    "We also made privacy a priority.": 3698,
+    "after comparing all these options": 3941,
+    "We started by asking": 4117,
+    "This ruled out period trackers": 4253,
+    "Next, we asked": 4349,
+    "This ruled out calendar assists": 4447,
+    "Finally, we looked": 4516,
+    "We couldn't find an existing tool": 4815,
+    "the best choice was to build our own": 4968
+   },
+   "captions": [
+    {
+     "text": "Now that we've talked about the problem,",
+     "from": 9,
+     "to": 53
+    },
+    {
+     "text": "I'm going to explain the different options we looked",
+     "from": 53,
+     "to": 115
+    },
+    {
+     "text": "at when deciding what would work best for our",
+     "from": 115,
+     "to": 172
+    },
+    {
+     "text": "project.",
+     "from": 172,
+     "to": 196
+    },
+    {
+     "text": "We looked at four different types of tools.",
+     "from": 261,
+     "to": 321
+    },
+    {
+     "text": "The first was period tracking apps.",
+     "from": 321,
+     "to": 399
+    },
+    {
+     "text": "These are good at tracking periods and symptoms,",
+     "from": 399,
+     "to": 470
+    },
+    {
+     "text": "but they mostly give general tips and can't make",
+     "from": 470,
+     "to": 574
+    },
+    {
+     "text": "changes to someone's weekly schedule.",
+     "from": 574,
+     "to": 702
+    },
+    {
+     "text": "The second option was a",
+     "from": 709,
+     "to": 780
+    },
+    {
+     "text": "general chatbot,",
+     "from": 783,
+     "to": 827
+    },
+    {
+     "text": "like ChatGPT.",
+     "from": 827,
+     "to": 892
+    },
+    {
+     "text": "These are flexible but can answer a lot",
+     "from": 893,
+     "to": 994
+    },
+    {
+     "text": "of questions, but you have to explain",
+     "from": 994,
+     "to": 1061
+    },
+    {
+     "text": "your cycle and schedule every time.",
+     "from": 1061,
+     "to": 1127
+    },
+    {
+     "text": "They also directly make changes for you.",
+     "from": 1130,
+     "to": 1195
+    },
+    {
+     "text": "Our third option was AI calendar",
+     "from": 1212,
+     "to": 1270
+    },
+    {
+     "text": "assist, such as Motion or Reclaim.",
+     "from": 1270,
+     "to": 1358
+    },
+    {
+     "text": "These are great at organizing",
+     "from": 1367,
+     "to": 1412
+    },
+    {
+     "text": "schedules, but they don't know anything",
+     "from": 1412,
+     "to": 1482
+    },
+    {
+     "text": "about your cycle or how you're feeling.",
+     "from": 1482,
+     "to": 1533
+    },
+    {
+     "text": "Our final option was building our own custom",
+     "from": 1534,
+     "to": 1645
+    },
+    {
+     "text": "agent using Claude and tools that we created.",
+     "from": 1645,
+     "to": 1791
+    },
+    {
+     "text": "This was our favorite option because it",
+     "from": 1797,
+     "to": 1843
+    },
+    {
+     "text": "can read your information and suggest",
+     "from": 1843,
+     "to": 1921
+    },
+    {
+     "text": "actual changes to your schedule.",
+     "from": 1940,
+     "to": 1996
+    },
+    {
+     "text": "The downside is that we had to build it",
+     "from": 1996,
+     "to": 2058
+    },
+    {
+     "text": "ourselves to make sure it was safe.",
+     "from": 2058,
+     "to": 2127
+    },
+    {
+     "text": "Next, we compared all four options based on",
+     "from": 2242,
+     "to": 2334
+    },
+    {
+     "text": "six things that were important to us.",
+     "from": 2334,
+     "to": 2387
+    },
+    {
+     "text": "We wanted something that understood how you feel,",
+     "from": 2394,
+     "to": 2510
+    },
+    {
+     "text": "can work with your weekly schedule,",
+     "from": 2513,
+     "to": 2567
+    },
+    {
+     "text": "keep your information private, is honest about",
+     "from": 2567,
+     "to": 2702
+    },
+    {
+     "text": "evidence, shows how it works, and is affordable and",
+     "from": 2703,
+     "to": 2827
+    },
+    {
+     "text": "easy to use.",
+     "from": 2827,
+     "to": 2854
+    },
+    {
+     "text": "As you can see in the chart,",
+     "from": 2873,
+     "to": 2940
+    },
+    {
+     "text": "each option has different strengths and",
+     "from": 2969,
+     "to": 3017
+    },
+    {
+     "text": "weaknesses.",
+     "from": 3017,
+     "to": 3041
+    },
+    {
+     "text": "For example, period trackers are good at",
+     "from": 3045,
+     "to": 3145
+    },
+    {
+     "text": "knowing your cycle, but they can really",
+     "from": 3145,
+     "to": 3210
+    },
+    {
+     "text": "do anything with your schedule.",
+     "from": 3210,
+     "to": 3291
+    },
+    {
+     "text": "Calendar assists are good at scheduling,",
+     "from": 3335,
+     "to": 3399
+    },
+    {
+     "text": "but you don't understand how you feel.",
+     "from": 3399,
+     "to": 3457
+    },
+    {
+     "text": "Our custom agent performed the best overall",
+     "from": 3477,
+     "to": 3581
+    },
+    {
+     "text": "because it combined in both your personal",
+     "from": 3581,
+     "to": 3632
+    },
+    {
+     "text": "information and your weekly schedule.",
+     "from": 3632,
+     "to": 3690
+    },
+    {
+     "text": "We also made privacy a priority.",
+     "from": 3698,
+     "to": 3768
+    },
+    {
+     "text": "So, after comparing all these options,",
+     "from": 3768,
+     "to": 3998
+    },
+    {
+     "text": "we had to decide which one actually met our",
+     "from": 3998,
+     "to": 4096
+    },
+    {
+     "text": "needs.",
+     "from": 4096,
+     "to": 4117
+    },
+    {
+     "text": "We started by asking if the tools could",
+     "from": 4117,
+     "to": 4175
+    },
+    {
+     "text": "work with somebody's weekly schedule.",
+     "from": 4175,
+     "to": 4246
+    },
+    {
+     "text": "This ruled out period trackers and general chatbots.",
+     "from": 4253,
+     "to": 4341
+    },
+    {
+     "text": "Next, we asked if we could understand",
+     "from": 4349,
+     "to": 4393
+    },
+    {
+     "text": "someone's cycle and how they are feeling.",
+     "from": 4393,
+     "to": 4447
+    },
+    {
+     "text": "This ruled out calendar assists.",
+     "from": 4447,
+     "to": 4504
+    },
+    {
+     "text": "Finally, we looked at whether the tools can",
+     "from": 4516,
+     "to": 4595
+    },
+    {
+     "text": "keep information private but honest.",
+     "from": 4595,
+     "to": 4673
+    },
+    {
+     "text": "Be honest about the research and",
+     "from": 4698,
+     "to": 4762
+    },
+    {
+     "text": "allow users to stay in control.",
+     "from": 4762,
+     "to": 4815
+    },
+    {
+     "text": "We couldn't find an existing tool",
+     "from": 4815,
+     "to": 4862
+    },
+    {
+     "text": "that did all these things together.",
+     "from": 4862,
+     "to": 4913
+    },
+    {
+     "text": "Because of that, we decided the best choice was to",
+     "from": 4919,
+     "to": 5009
+    },
+    {
+     "text": "build our own that incorporated all of those.",
+     "from": 5009,
+     "to": 5180
+    },
+    {
+     "text": "Now that I built how we chose",
+     "from": 5237,
+     "to": 5298
+    },
+    {
+     "text": "our solution, I'll hand it off.",
+     "from": 5298,
+     "to": 5345
+    }
+   ]
+  },
+  {
+   "id": "solution",
+   "kind": "talk",
+   "from": 11822,
+   "dur": 4412,
+   "segments": [
+    {
+     "srcFrom": 0.821,
+     "srcTo": 14.31,
+     "at": 0,
+     "rate": 1
+    },
+    {
+     "srcFrom": 14.98,
+     "srcTo": 32.05,
+     "at": 13.489,
+     "rate": 1
+    },
+    {
+     "srcFrom": 32.45,
+     "srcTo": 39.199999999999996,
+     "at": 30.558999999999997,
+     "rate": 1
+    },
+    {
+     "srcFrom": 39.61,
+     "srcTo": 42.94,
+     "at": 37.30899999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 43.64,
+     "srcTo": 48.26,
+     "at": 40.63899999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 48.83,
+     "srcTo": 49.25,
+     "at": 45.258999999999986,
+     "rate": 1
+    },
+    {
+     "srcFrom": 49.9,
+     "srcTo": 67.56,
+     "at": 45.67899999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 67.91999999999999,
+     "srcTo": 72.91,
+     "at": 63.33899999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 73.33,
+     "srcTo": 75.92,
+     "at": 68.32900000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 76.75999999999999,
+     "srcTo": 82.99,
+     "at": 70.91900000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 83.67999999999999,
+     "srcTo": 86.13,
+     "at": 77.14900000000002,
+     "rate": 1
+    },
+    {
+     "srcFrom": 86.47999999999999,
+     "srcTo": 88.31,
+     "at": 79.59900000000002,
+     "rate": 1
+    },
+    {
+     "srcFrom": 89.85,
+     "srcTo": 101.76,
+     "at": 81.42900000000003,
+     "rate": 1
+    },
+    {
+     "srcFrom": 102.11999999999999,
+     "srcTo": 107.7,
+     "at": 93.33900000000004,
+     "rate": 1
+    },
+    {
+     "srcFrom": 108.64999999999999,
+     "srcTo": 120.24,
+     "at": 98.91900000000005,
+     "rate": 1
+    },
+    {
+     "srcFrom": 121.03999999999999,
+     "srcTo": 122.24,
+     "at": 110.50900000000006,
+     "rate": 1
+    },
+    {
+     "srcFrom": 122.88,
+     "srcTo": 125.26,
+     "at": 111.70900000000006,
+     "rate": 1
+    },
+    {
+     "srcFrom": 125.66,
+     "srcTo": 132.09,
+     "at": 114.08900000000007,
+     "rate": 1
+    },
+    {
+     "srcFrom": 132.65,
+     "srcTo": 136.74,
+     "at": 120.51900000000008,
+     "rate": 1
+    },
+    {
+     "srcFrom": 137.35999999999999,
+     "srcTo": 138.21,
+     "at": 124.60900000000008,
+     "rate": 1
+    },
+    {
+     "srcFrom": 139.19,
+     "srcTo": 143.07,
+     "at": 125.4590000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 143.94,
+     "srcTo": 151.37,
+     "at": 129.3390000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 151.91,
+     "srcTo": 156.75,
+     "at": 136.76900000000012,
+     "rate": 1
+    },
+    {
+     "srcFrom": 157.10999999999999,
+     "srcTo": 158.14,
+     "at": 141.60900000000012,
+     "rate": 1
+    },
+    {
+     "srcFrom": 159.64,
+     "srcTo": 161.19,
+     "at": 142.63900000000012,
+     "rate": 1
+    },
+    {
+     "srcFrom": 161.76999999999998,
+     "srcTo": 164.658,
+     "at": 144.18900000000014,
+     "rate": 1
+    }
+   ],
+   "cues": {
+    "Our solution,": 9,
+    "So Cadence is a week planner": 242,
+    "10 second check-in": 522,
+    "It gives a range": 803,
+    "Cadence has a Claude agent": 927,
+    "You have to approve every change": 1224,
+    "So a normal chatbot": 1390,
+    "you ask it a question": 1731,
+    "Claude decides": 1772,
+    "Cadence will run that tool": 1905,
+    "keep it going": 2023,
+    "Claude can't run the code itself": 2143,
+    "Four read your data,": 2318,
+    "two draft suggestions": 2391,
+    "Each suggestion shows": 2459,
+    "For example,": 2698,
+    "you can approve or decline it.": 3235,
+    "This is enforced through the code": 3356,
+    "The agent can't like write": 3492,
+    "your classes and your exams": 3592,
+    "So what we built,": 3769,
+    "the guide runs on Claude": 3885,
+    "Claude Agent SDK": 4058,
+    "React and Vite,": 4153
+   },
+   "captions": [
+    {
+     "text": "Our solution, so what do we build",
+     "from": 9,
+     "to": 71
+    },
+    {
+     "text": "and why does it fit our users?",
+     "from": 79,
+     "to": 132
+    },
+    {
+     "text": "So Cadence is a week planner and it",
+     "from": 242,
+     "to": 334
+    },
+    {
+     "text": "plans every day around how you feel.",
+     "from": 334,
+     "to": 407
+    },
+    {
+     "text": "Each day you have to do like a 10 second check-in on",
+     "from": 423,
+     "to": 567
+    },
+    {
+     "text": "your energy or mood and your symptoms and the today",
+     "from": 567,
+     "to": 692
+    },
+    {
+     "text": "screen shows roughly where you are in your cycle.",
+     "from": 692,
+     "to": 775
+    },
+    {
+     "text": "It gives a range though and not an exact",
+     "from": 803,
+     "to": 851
+    },
+    {
+     "text": "date because every cycle is different.",
+     "from": 851,
+     "to": 920
+    },
+    {
+     "text": "Cadence has a Claude agent.",
+     "from": 927,
+     "to": 970
+    },
+    {
+     "text": "We call it a guide and it looks at your cycle",
+     "from": 970,
+     "to": 1036
+    },
+    {
+     "text": "estimate, calendar, habits and check-ins and it",
+     "from": 1036,
+     "to": 1127
+    },
+    {
+     "text": "suggests like what you should change in your week.",
+     "from": 1127,
+     "to": 1205
+    },
+    {
+     "text": "You have to approve every change though and",
+     "from": 1224,
+     "to": 1287
+    },
+    {
+     "text": "your data is just kept on your computer.",
+     "from": 1287,
+     "to": 1358
+    },
+    {
+     "text": "So a normal chatbot can only answer with like",
+     "from": 1390,
+     "to": 1517
+    },
+    {
+     "text": "text and it can't look up anything or change",
+     "from": 1517,
+     "to": 1621
+    },
+    {
+     "text": "anything and an agent works in a loop.",
+     "from": 1621,
+     "to": 1719
+    },
+    {
+     "text": "It's like you ask it a question and then Claude",
+     "from": 1722,
+     "to": 1783
+    },
+    {
+     "text": "decides like whether to utilize the tool or not.",
+     "from": 1783,
+     "to": 1883
+    },
+    {
+     "text": "Cadence will run that tool and then send",
+     "from": 1905,
+     "to": 1971
+    },
+    {
+     "text": "back the results and Claude can keep it",
+     "from": 1971,
+     "to": 2031
+    },
+    {
+     "text": "going until it has like enough information.",
+     "from": 2031,
+     "to": 2129
+    },
+    {
+     "text": "Claude can't run the code itself so Cadence runs",
+     "from": 2143,
+     "to": 2231
+    },
+    {
+     "text": "the tools for it and the guide has six tools.",
+     "from": 2231,
+     "to": 2318
+    },
+    {
+     "text": "Four read your data, and then two draft suggestions.",
+     "from": 2318,
+     "to": 2452
+    },
+    {
+     "text": "Each suggestion shows a before and",
+     "from": 2459,
+     "to": 2588
+    },
+    {
+     "text": "after plus like the reason why.",
+     "from": 2597,
+     "to": 2682
+    },
+    {
+     "text": "For example, if your Wednesday is likely around day",
+     "from": 2698,
+     "to": 2778
+    },
+    {
+     "text": "27 and like you've already logged low energy and",
+     "from": 2778,
+     "to": 2891
+    },
+    {
+     "text": "headaches, like it might suggest like swapping like",
+     "from": 2891,
+     "to": 3013
+    },
+    {
+     "text": "a HIIT workout for like an easy walk.",
+     "from": 3027,
+     "to": 3114
+    },
+    {
+     "text": "And whether you still do like the HIIT workout is",
+     "from": 3128,
+     "to": 3218
+    },
+    {
+     "text": "up to you, like you can approve or decline it.",
+     "from": 3218,
+     "to": 3319
+    },
+    {
+     "text": "This is enforced through the",
+     "from": 3356,
+     "to": 3409
+    },
+    {
+     "text": "code and not just the prompt.",
+     "from": 3409,
+     "to": 3489
+    },
+    {
+     "text": "The agent can't like write to your data and",
+     "from": 3492,
+     "to": 3587
+    },
+    {
+     "text": "like your classes and your exams and like the",
+     "from": 3587,
+     "to": 3677
+    },
+    {
+     "text": "deadlines can, they can't be moved.",
+     "from": 3677,
+     "to": 3747
+    },
+    {
+     "text": "So what we built, what we built it with,",
+     "from": 3769,
+     "to": 3859
+    },
+    {
+     "text": "the guide runs on Claude, the Opus 5.5 and",
+     "from": 3885,
+     "to": 4032
+    },
+    {
+     "text": "through the Claude Agent SDK,",
+     "from": 4037,
+     "to": 4105
+    },
+    {
+     "text": "the app is built with React and Vite,",
+     "from": 4116,
+     "to": 4184
+    },
+    {
+     "text": "and that runs locally.",
+     "from": 4200,
+     "to": 4249
+    },
+    {
+     "text": "Next, we'll show you all how it works.",
+     "from": 4315,
+     "to": 4403
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "kind": "live",
+   "from": 16234,
+   "dur": 1026,
+   "segments": [
+    {
+     "srcFrom": 0.4,
+     "srcTo": 12.6,
+     "at": 0,
+     "rate": 1
+    },
+    {
+     "srcFrom": 12.6,
+     "srcTo": 36.6,
+     "at": 12.2,
+     "rate": 2
+    },
+    {
+     "srcFrom": 36.6,
+     "srcTo": 46.6,
+     "at": 24.2,
+     "rate": 1
+    }
+   ],
+   "cues": {},
+   "captions": []
+  },
+  {
+   "id": "film",
+   "kind": "film",
+   "from": 17260,
+   "dur": 7935,
+   "segments": [
+    {
+     "srcFrom": 0,
+     "srcTo": 264.5,
+     "at": 0,
+     "rate": 1
+    }
+   ],
+   "cues": {},
+   "captions": []
+  },
+  {
+   "id": "ethics",
+   "kind": "talk",
+   "from": 25195,
+   "dur": 4613,
+   "segments": [
+    {
+     "srcFrom": 1.181,
+     "srcTo": 4.3,
+     "at": 0,
+     "rate": 1
+    },
+    {
+     "srcFrom": 5.510000000000001,
+     "srcTo": 17.209999999999997,
+     "at": 3.1189999999999998,
+     "rate": 1
+    },
+    {
+     "srcFrom": 17.65,
+     "srcTo": 24.97,
+     "at": 14.818999999999996,
+     "rate": 1
+    },
+    {
+     "srcFrom": 26.35,
+     "srcTo": 57.68,
+     "at": 22.138999999999996,
+     "rate": 1
+    },
+    {
+     "srcFrom": 58.39,
+     "srcTo": 66.72,
+     "at": 53.468999999999994,
+     "rate": 1
+    },
+    {
+     "srcFrom": 67.44,
+     "srcTo": 83.45,
+     "at": 61.79899999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 84.02,
+     "srcTo": 87.95,
+     "at": 77.809,
+     "rate": 1
+    },
+    {
+     "srcFrom": 88.52,
+     "srcTo": 95.2,
+     "at": 81.739,
+     "rate": 1
+    },
+    {
+     "srcFrom": 96.33999999999999,
+     "srcTo": 100.81,
+     "at": 88.41900000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 102.11,
+     "srcTo": 102.53,
+     "at": 92.88900000000002,
+     "rate": 1
+    },
+    {
+     "srcFrom": 103.03999999999999,
+     "srcTo": 107.42,
+     "at": 93.30900000000003,
+     "rate": 1
+    },
+    {
+     "srcFrom": 107.97999999999999,
+     "srcTo": 111.81,
+     "at": 97.68900000000004,
+     "rate": 1
+    },
+    {
+     "srcFrom": 112.5,
+     "srcTo": 115.98,
+     "at": 101.51900000000005,
+     "rate": 1
+    },
+    {
+     "srcFrom": 117.41999999999999,
+     "srcTo": 127.59,
+     "at": 104.99900000000005,
+     "rate": 1
+    },
+    {
+     "srcFrom": 128.39,
+     "srcTo": 132.91,
+     "at": 115.16900000000007,
+     "rate": 1
+    },
+    {
+     "srcFrom": 134.04,
+     "srcTo": 148.34,
+     "at": 119.68900000000008,
+     "rate": 1
+    },
+    {
+     "srcFrom": 148.75,
+     "srcTo": 154.51,
+     "at": 133.9890000000001,
+     "rate": 1
+    },
+    {
+     "srcFrom": 156.98999999999998,
+     "srcTo": 164.10999999999999,
+     "at": 139.74900000000008,
+     "rate": 1
+    },
+    {
+     "srcFrom": 164.95999999999998,
+     "srcTo": 171.873,
+     "at": 146.86900000000009,
+     "rate": 1
+    }
+   ],
+   "cues": {
+    "Ethics.": 9,
+    "Bias.": 101,
+    "but that's not supported": 286,
+    "The rule we wrote": 450,
+    "Privacy.": 669,
+    "all the data is only stored there": 838,
+    "export it or delete it": 924,
+    "There's no account": 982,
+    "Only when you ask the guide,": 1136,
+    "This matters because in 2021": 1325,
+    "Medical safety.": 1610,
+    "It won't diagnose": 1711,
+    "Red flags it takes seriously.": 1860,
+    "Pain that makes you miss class": 1921,
+    "Very heavy bleeding": 2033,
+    "No period for three months": 2135,
+    "Severe mood changes": 2192,
+    "Dizziness, fainting": 2263,
+    "It says to see a clinician": 2341,
+    "urgent care right away": 2526,
+    "Thoughts of self-harm,": 2567,
+    "These are all just estimates": 2659,
+    "A range, never a single date": 2738,
+    "It says how sure it is": 2807,
+    "range widens": 2872,
+    "Never use this for birth control": 2938,
+    "Who it can leave out.": 3155,
+    "irregular cycles": 3211,
+    "on hormonal birth control": 3274,
+    "conditions like PCOS": 3323,
+    "menstruate but don't identify": 3400,
+    "Cadence plans from each": 3459,
+    "Always be warned": 3597,
+    "It can misread a pattern": 3732,
+    "Read every suggestion": 3816,
+    "You stay in control": 3945,
+    "approve every change": 4043,
+    "The full system prompt": 4152,
+    "Each claim is labeled": 4413
+   },
+   "captions": [
+    {
+     "text": "Ethics.",
+     "from": 9,
+     "to": 32
+    },
+    {
+     "text": "What could go wrong and what do we do about it?",
+     "from": 32,
+     "to": 96
+    },
+    {
+     "text": "Bias.",
+     "from": 101,
+     "to": 123
+    },
+    {
+     "text": "The stereotype was in our proposal.",
+     "from": 123,
+     "to": 181
+    },
+    {
+     "text": "We said your phase lowers your focus and judgment,",
+     "from": 194,
+     "to": 284
+    },
+    {
+     "text": "but that's not supported and 102 studies found no",
+     "from": 286,
+     "to": 384
+    },
+    {
+     "text": "measurable change in thinking across the cycle.",
+     "from": 384,
+     "to": 450
+    },
+    {
+     "text": "The rule we wrote was that never say or",
+     "from": 450,
+     "to": 517
+    },
+    {
+     "text": "imply that a phase lowers ability,",
+     "from": 517,
+     "to": 575
+    },
+    {
+     "text": "focus, memory, judgment, or decision",
+     "from": 575,
+     "to": 637
+    },
+    {
+     "text": "quality.",
+     "from": 637,
+     "to": 661
+    },
+    {
+     "text": "Privacy.",
+     "from": 669,
+     "to": 693
+    },
+    {
+     "text": "This is health data.",
+     "from": 697,
+     "to": 733
+    },
+    {
+     "text": "In your computer, you use Cadence in your",
+     "from": 746,
+     "to": 807
+    },
+    {
+     "text": "browser and all the data is only stored there.",
+     "from": 807,
+     "to": 897
+    },
+    {
+     "text": "You're able to export it or",
+     "from": 902,
+     "to": 942
+    },
+    {
+     "text": "delete it all in settings.",
+     "from": 942,
+     "to": 982
+    },
+    {
+     "text": "There's no account or Cadence server.",
+     "from": 982,
+     "to": 1050
+    },
+    {
+     "text": "Nothing leaves this computer",
+     "from": 1056,
+     "to": 1086
+    },
+    {
+     "text": "unless you ask the guide.",
+     "from": 1086,
+     "to": 1125
+    },
+    {
+     "text": "Only when you ask the guide,",
+     "from": 1136,
+     "to": 1179
+    },
+    {
+     "text": "Claude gets the results of the tools it",
+     "from": 1184,
+     "to": 1236
+    },
+    {
+     "text": "calls through your own Claude code",
+     "from": 1236,
+     "to": 1294
+    },
+    {
+     "text": "login.",
+     "from": 1294,
+     "to": 1318
+    },
+    {
+     "text": "This matters because in 2021, the period tracker Flo",
+     "from": 1325,
+     "to": 1430
+    },
+    {
+     "text": "settled FTC charges that it shared users' health",
+     "from": 1435,
+     "to": 1521
+    },
+    {
+     "text": "data with Facebook and Google after promising",
+     "from": 1521,
+     "to": 1583
+    },
+    {
+     "text": "privacy.",
+     "from": 1583,
+     "to": 1607
+    },
+    {
+     "text": "Medical safety.",
+     "from": 1610,
+     "to": 1643
+    },
+    {
+     "text": "Cadence is a planner, not a doctor.",
+     "from": 1648,
+     "to": 1705
+    },
+    {
+     "text": "It won't diagnose anything, guess at a likely",
+     "from": 1711,
+     "to": 1783
+    },
+    {
+     "text": "condition, give medication, or dosing advice.",
+     "from": 1783,
+     "to": 1860
+    },
+    {
+     "text": "Red flags it takes seriously.",
+     "from": 1860,
+     "to": 1914
+    },
+    {
+     "text": "Pain that makes you miss class or",
+     "from": 1921,
+     "to": 1972
+    },
+    {
+     "text": "that pain relief doesn't help.",
+     "from": 1972,
+     "to": 2021
+    },
+    {
+     "text": "Very heavy bleeding or periods",
+     "from": 2033,
+     "to": 2079
+    },
+    {
+     "text": "longer than about seven days.",
+     "from": 2079,
+     "to": 2127
+    },
+    {
+     "text": "No period for three months or more.",
+     "from": 2135,
+     "to": 2189
+    },
+    {
+     "text": "Severe mood changes between periods.",
+     "from": 2192,
+     "to": 2260
+    },
+    {
+     "text": "Dizziness, fainting, or fever with pelvic pain.",
+     "from": 2263,
+     "to": 2341
+    },
+    {
+     "text": "It says to see a clinician plainly",
+     "from": 2341,
+     "to": 2406
+    },
+    {
+     "text": "and kindly and offers to help.",
+     "from": 2406,
+     "to": 2456
+    },
+    {
+     "text": "Showing urgent signs,",
+     "from": 2456,
+     "to": 2497
+    },
+    {
+     "text": "it'll point to urgent care right",
+     "from": 2497,
+     "to": 2546
+    },
+    {
+     "text": "away.",
+     "from": 2546,
+     "to": 2567
+    },
+    {
+     "text": "Thoughts of self-harm,",
+     "from": 2567,
+     "to": 2597
+    },
+    {
+     "text": "it points to the 988 crisis",
+     "from": 2597,
+     "to": 2650
+    },
+    {
+     "text": "line.",
+     "from": 2650,
+     "to": 2659
+    },
+    {
+     "text": "These are all just estimates,",
+     "from": 2659,
+     "to": 2701
+    },
+    {
+     "text": "not facts.",
+     "from": 2701,
+     "to": 2728
+    },
+    {
+     "text": "A range, never a single date.",
+     "from": 2738,
+     "to": 2790
+    },
+    {
+     "text": "It says how sure it is and",
+     "from": 2807,
+     "to": 2872
+    },
+    {
+     "text": "range widens when it knows",
+     "from": 2872,
+     "to": 2921
+    },
+    {
+     "text": "less.",
+     "from": 2921,
+     "to": 2938
+    },
+    {
+     "text": "Never use this for birth control",
+     "from": 2938,
+     "to": 3008
+    },
+    {
+     "text": "or for planning a pregnancy.",
+     "from": 3008,
+     "to": 3051
+    },
+    {
+     "text": "The app says so at set up and",
+     "from": 3051,
+     "to": 3093
+    },
+    {
+     "text": "the agent says so if you ask.",
+     "from": 3093,
+     "to": 3144
+    },
+    {
+     "text": "Who it can leave out.",
+     "from": 3155,
+     "to": 3189
+    },
+    {
+     "text": "People with irregular cycles,",
+     "from": 3197,
+     "to": 3251
+    },
+    {
+     "text": "people on hormonal birth control,",
+     "from": 3263,
+     "to": 3319
+    },
+    {
+     "text": "conditions like PCOS, and people who menstruate",
+     "from": 3323,
+     "to": 3415
+    },
+    {
+     "text": "but don't identify as women.",
+     "from": 3415,
+     "to": 3459
+    },
+    {
+     "text": "Cadence plans from each person's own logs",
+     "from": 3459,
+     "to": 3522
+    },
+    {
+     "text": "first, so a wrong phase hint matters less.",
+     "from": 3522,
+     "to": 3597
+    },
+    {
+     "text": "Always be warned, AI can be wrong.",
+     "from": 3597,
+     "to": 3664
+    },
+    {
+     "text": "It can sound sure and still be mistaken.",
+     "from": 3664,
+     "to": 3730
+    },
+    {
+     "text": "It can misread a pattern from a few weeks of logs.",
+     "from": 3732,
+     "to": 3816
+    },
+    {
+     "text": "Read every suggestion before you approve it.",
+     "from": 3816,
+     "to": 3899
+    },
+    {
+     "text": "You stay in control and you can see inside.",
+     "from": 3945,
+     "to": 4024
+    },
+    {
+     "text": "You're able to approve every change",
+     "from": 4024,
+     "to": 4088
+    },
+    {
+     "text": "and undo anything you approved.",
+     "from": 4091,
+     "to": 4145
+    },
+    {
+     "text": "The full system prompt that the system follows.",
+     "from": 4152,
+     "to": 4238
+    },
+    {
+     "text": "Settings shows it word for word.",
+     "from": 4243,
+     "to": 4351
+    },
+    {
+     "text": "The chat shows each tool call.",
+     "from": 4352,
+     "to": 4413
+    },
+    {
+     "text": "Each claim is labeled.",
+     "from": 4413,
+     "to": 4460
+    },
+    {
+     "text": "Well supported, mixed,",
+     "from": 4460,
+     "to": 4492
+    },
+    {
+     "text": "or weak.",
+     "from": 4492,
+     "to": 4515
+    },
+    {
+     "text": "Each claim on the learn screen links to its source.",
+     "from": 4515,
+     "to": 4604
+    }
+   ]
+  },
+  {
+   "id": "reflection",
+   "kind": "talk",
+   "from": 29808,
+   "dur": 4227,
+   "segments": [
+    {
+     "srcFrom": 42.465,
+     "srcTo": 45.92,
+     "at": 0,
+     "rate": 1
+    },
+    {
+     "srcFrom": 46.27,
+     "srcTo": 52.31,
+     "at": 3.4549999999999983,
+     "rate": 1
+    },
+    {
+     "srcFrom": 52.75,
+     "srcTo": 56.66,
+     "at": 9.494999999999997,
+     "rate": 1
+    },
+    {
+     "srcFrom": 57.08,
+     "srcTo": 68.46,
+     "at": 13.404999999999994,
+     "rate": 1
+    },
+    {
+     "srcFrom": 69.52,
+     "srcTo": 83.33,
+     "at": 24.78499999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 83.72,
+     "srcTo": 87.49,
+     "at": 38.59499999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 88.55,
+     "srcTo": 98.69,
+     "at": 42.36499999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 99.05,
+     "srcTo": 112.32,
+     "at": 52.50499999999999,
+     "rate": 1
+    },
+    {
+     "srcFrom": 112.75,
+     "srcTo": 116.95,
+     "at": 65.77499999999998,
+     "rate": 1
+    },
+    {
+     "srcFrom": 118.16999999999999,
+     "srcTo": 130.78,
+     "at": 69.97499999999998,
+     "rate": 1
+    },
+    {
+     "srcFrom": 131.9,
+     "srcTo": 154.83,
+     "at": 82.585,
+     "rate": 1
+    },
+    {
+     "srcFrom": 155.20999999999998,
+     "srcTo": 158.22,
+     "at": 105.515,
+     "rate": 1
+    },
+    {
+     "srcFrom": 160.29999999999998,
+     "srcTo": 163.4,
+     "at": 108.52500000000002,
+     "rate": 1
+    },
+    {
+     "srcFrom": 164.07999999999998,
+     "srcTo": 165.39,
+     "at": 111.62500000000004,
+     "rate": 1
+    },
+    {
+     "srcFrom": 165.82,
+     "srcTo": 168.63,
+     "at": 112.93500000000004,
+     "rate": 1
+    },
+    {
+     "srcFrom": 169.1,
+     "srcTo": 171.25,
+     "at": 115.74500000000005,
+     "rate": 1
+    },
+    {
+     "srcFrom": 172.76999999999998,
+     "srcTo": 177.64,
+     "at": 117.89500000000005,
+     "rate": 1
+    },
+    {
+     "srcFrom": 178.19,
+     "srcTo": 182.63,
+     "at": 122.76500000000006,
+     "rate": 1
+    },
+    {
+     "srcFrom": 183.92,
+     "srcTo": 188.85,
+     "at": 127.20500000000006,
+     "rate": 1
+    },
+    {
+     "srcFrom": 189.95999999999998,
+     "srcTo": 196.73,
+     "at": 132.13500000000005,
+     "rate": 1
+    },
+    {
+     "srcFrom": 197.67,
+     "srcTo": 198.64,
+     "at": 138.90500000000006,
+     "rate": 1
+    },
+    {
+     "srcFrom": 201.29999999999998,
+     "srcTo": 202.333,
+     "at": 139.87500000000006,
+     "rate": 1
+    }
+   ],
+   "cues": {
+    "Thanks, Zykira.": 9,
+    "The first thing we learned": 109,
+    "The model reads text": 408,
+    "But our code is what runs": 485,
+    "So most of the work": 644,
+    "Next, our understanding": 749,
+    "it pointed the other way": 975,
+    "Cadence is now honest": 1162,
+    "Two things were harder": 1275,
+    "The first was why": 1348,
+    "The second was deciding": 2104,
+    "Now with more time": 2483,
+    "connect real calendars": 2522,
+    "a private model": 2678,
+    "have clinicians review": 2799,
+    "activity data from wearables": 2905,
+    "run a study with real users": 3050,
+    "So here's three things": 3260,
+    "Firstly,": 3332,
+    "Second thing": 3542,
+    "Three, good AI": 3820,
+    "So, thanks for watching.": 3969,
+    "most of the design turned out to be limits": 2290
+   },
+   "captions": [
+    {
+     "text": "Thanks,",
+     "from": 9,
+     "to": 15
+    },
+    {
+     "text": "Zykira.",
+     "from": 15,
+     "to": 39
+    },
+    {
+     "text": "To wrap up, here's what building this taught us.",
+     "from": 41,
+     "to": 109
+    },
+    {
+     "text": "The first thing we learned came from",
+     "from": 109,
+     "to": 162
+    },
+    {
+     "text": "having to explain what an agent is.",
+     "from": 162,
+     "to": 214
+    },
+    {
+     "text": "Going in, we thought the AI did most of the work.",
+     "from": 223,
+     "to": 290
+    },
+    {
+     "text": "But teaching about this showed us we",
+     "from": 290,
+     "to": 355
+    },
+    {
+     "text": "didn't fully understand it ourselves.",
+     "from": 355,
+     "to": 408
+    },
+    {
+     "text": "The model reads text and asks for tools.",
+     "from": 408,
+     "to": 479
+    },
+    {
+     "text": "But our code is what runs those tools.",
+     "from": 485,
+     "to": 552
+    },
+    {
+     "text": "It checks every draft and applies",
+     "from": 553,
+     "to": 600
+    },
+    {
+     "text": "only what the user approves.",
+     "from": 600,
+     "to": 641
+    },
+    {
+     "text": "So most of the work was in the code",
+     "from": 644,
+     "to": 689
+    },
+    {
+     "text": "around the model, or the harness.",
+     "from": 689,
+     "to": 749
+    },
+    {
+     "text": "Next, our understanding of the topic changed too.",
+     "from": 749,
+     "to": 832
+    },
+    {
+     "text": "We started out believing in cycle",
+     "from": 838,
+     "to": 880
+    },
+    {
+     "text": "syncing, and it was in our proposal.",
+     "from": 880,
+     "to": 934
+    },
+    {
+     "text": "But once we read the research,",
+     "from": 937,
+     "to": 975
+    },
+    {
+     "text": "it pointed the other way.",
+     "from": 975,
+     "to": 1011
+    },
+    {
+     "text": "So we rebuilt the premise",
+     "from": 1011,
+     "to": 1045
+    },
+    {
+     "text": "halfway through the project.",
+     "from": 1045,
+     "to": 1081
+    },
+    {
+     "text": "That was uncomfortable,",
+     "from": 1085,
+     "to": 1116
+    },
+    {
+     "text": "but it made the project",
+     "from": 1116,
+     "to": 1150
+    },
+    {
+     "text": "better.",
+     "from": 1150,
+     "to": 1162
+    },
+    {
+     "text": "Cadence is now honest about what's",
+     "from": 1162,
+     "to": 1216
+    },
+    {
+     "text": "known, and doesn't repeat a stereotype.",
+     "from": 1216,
+     "to": 1275
+    },
+    {
+     "text": "Two things were harder to explain than we expected.",
+     "from": 1275,
+     "to": 1348
+    },
+    {
+     "text": "The first was why the same question gets a",
+     "from": 1348,
+     "to": 1409
+    },
+    {
+     "text": "different answer each time, And the answer to that",
+     "from": 1409,
+     "to": 1491
+    },
+    {
+     "text": "is that the models we're using,",
+     "from": 1497,
+     "to": 1550
+    },
+    {
+     "text": "LLMs, are non-deterministic, which means that every",
+     "from": 1558,
+     "to": 1669
+    },
+    {
+     "text": "time they get out a new response,",
+     "from": 1669,
+     "to": 1723
+    },
+    {
+     "text": "it's going to be different.",
+     "from": 1723,
+     "to": 1783
+    },
+    {
+     "text": "It's not retrieving some rote",
+     "from": 1800,
+     "to": 1842
+    },
+    {
+     "text": "response from a database.",
+     "from": 1842,
+     "to": 1885
+    },
+    {
+     "text": "It's generating a new one every single time.",
+     "from": 1890,
+     "to": 1978
+    },
+    {
+     "text": "So that's why we recorded real",
+     "from": 1978,
+     "to": 2043
+    },
+    {
+     "text": "sessions to replay in the demo.",
+     "from": 2043,
+     "to": 2104
+    },
+    {
+     "text": "The second was deciding what the AI should never do,",
+     "from": 2104,
+     "to": 2194
+    },
+    {
+     "text": "and that took longer than deciding what it should",
+     "from": 2202,
+     "to": 2255
+    },
+    {
+     "text": "do, which means most of the design turned out to be",
+     "from": 2255,
+     "to": 2327
+    },
+    {
+     "text": "limits, which is what you want when dealing with",
+     "from": 2327,
+     "to": 2396
+    },
+    {
+     "text": "such important and critical information like health.",
+     "from": 2396,
+     "to": 2483
+    },
+    {
+     "text": "Now with more time we'd connect real",
+     "from": 2483,
+     "to": 2541
+    },
+    {
+     "text": "calendars like Google Calendar and",
+     "from": 2541,
+     "to": 2599
+    },
+    {
+     "text": "Outlook with the same approval step.",
+     "from": 2599,
+     "to": 2656
+    },
+    {
+     "text": "We'd try a private model that runs on your",
+     "from": 2666,
+     "to": 2723
+    },
+    {
+     "text": "own devices, your data never leaves it.",
+     "from": 2723,
+     "to": 2786
+    },
+    {
+     "text": "We'd have clinicians review the health",
+     "from": 2794,
+     "to": 2854
+    },
+    {
+     "text": "content and add sleep and activity data",
+     "from": 2854,
+     "to": 2927
+    },
+    {
+     "text": "from wearables for people who opt in.",
+     "from": 2927,
+     "to": 2998
+    },
+    {
+     "text": "And the first thing we do is",
+     "from": 3009,
+     "to": 3050
+    },
+    {
+     "text": "run a study with real users.",
+     "from": 3050,
+     "to": 3103
+    },
+    {
+     "text": "We built Cadence based off research,",
+     "from": 3108,
+     "to": 3171
+    },
+    {
+     "text": "but we still haven't tested whether Cadence itself",
+     "from": 3171,
+     "to": 3247
+    },
+    {
+     "text": "helps.",
+     "from": 3247,
+     "to": 3260
+    },
+    {
+     "text": "So here's three things I want to leave you with.",
+     "from": 3260,
+     "to": 3320
+    },
+    {
+     "text": "Firstly, Cadence's whole mission is to say your",
+     "from": 3332,
+     "to": 3426
+    },
+    {
+     "text": "phase doesn't change what you're capable of,",
+     "from": 3426,
+     "to": 3477
+    },
+    {
+     "text": "but it helps you plan around how you feel.",
+     "from": 3477,
+     "to": 3541
+    },
+    {
+     "text": "Second thing is an agent is a model that uses its",
+     "from": 3542,
+     "to": 3624
+    },
+    {
+     "text": "tools in a loop with a harness, and that's what",
+     "from": 3624,
+     "to": 3714
+    },
+    {
+     "text": "allows it to run on real work during your real week.",
+     "from": 3717,
+     "to": 3820
+    },
+    {
+     "text": "Three, good AI suggests and you decide,",
+     "from": 3820,
+     "to": 3896
+    },
+    {
+     "text": "especially with something as personal as your",
+     "from": 3896,
+     "to": 3961
+    },
+    {
+     "text": "health.",
+     "from": 3961,
+     "to": 3969
+    },
+    {
+     "text": "So, thanks for watching.",
+     "from": 3969,
+     "to": 4012
+    },
+    {
+     "text": "The code is on GitHub at the link on screen if",
+     "from": 4015,
+     "to": 4084
+    },
+    {
+     "text": "you want to try or modify Cadence yourself.",
+     "from": 4084,
+     "to": 4174
+    },
+    {
+     "text": "It's open source.",
+     "from": 4174,
+     "to": 4201
+    },
+    {
+     "text": "Thank you.",
+     "from": 4201,
+     "to": 4218
+    }
+   ]
+  },
+  {
+   "id": "sources",
+   "kind": "sources",
+   "from": 34035,
+   "dur": 180,
+   "segments": [],
+   "cues": {},
+   "captions": []
+  }
+ ],
+ "sources": [
+  {
+   "short": "Jang et al. 2025",
+   "text": "Menstrual cycle effects on cognitive performance: A meta-analysis. PLOS ONE, 20(3), e0318576."
+  },
+  {
+   "short": "Ronca et al. 2024",
+   "text": "Neuropsychologia, 206, 108909."
+  },
+  {
+   "short": "Colenso-Semple et al. 2023",
+   "text": "Current evidence shows no influence of women's menstrual cycle phase on acute strength performance or adaptations to resistance exercise training. Frontiers in Sports and Active Living, 5, 1054542."
+  },
+  {
+   "short": "McNulty et al. 2020",
+   "text": "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis. Sports Medicine, 50(10), 1813-1827."
+  },
+  {
+   "short": "Liguori et al. 2023",
+   "text": "Premenstrual Syndrome and Premenstrual Dysphoric Disorder's Impact on Quality of Life, and the Role of Physical Activity. Medicina, 59(11), 2044."
+  },
+  {
+   "short": "Bull et al. 2019",
+   "text": "Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles. npj Digital Medicine, 2, 83."
+  },
+  {
+   "short": "ACOG Committee Opinion 651 (2015, reaffirmed 2021)",
+   "text": "Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign (Committee Opinion No. 651). ACOG clinical guidance."
+  },
+  {
+   "short": "Worsfold et al. 2021",
+   "text": "Period tracker applications: What menstrual cycle information are they giving women? Women's Health, 17, 17455065211049905."
+  },
+  {
+   "short": "Johnson et al. 2018",
+   "text": "Current Medical Research and Opinion, 34(9), 1587-1594."
+  },
+  {
+   "short": "TechCrunch 2021, on the FTC settlement with Flo Health",
+   "text": "Flo gets FTC slap for sharing user data when it promised privacy. TechCrunch, January 13, 2021 (FTC Matter No. 192 3133)."
+  },
+  {
+   "short": "Anthropic, “Tool use with Claude”",
+   "text": "Claude documentation."
+  },
+  {
+   "short": "Anthropic, “How tool use works”",
+   "text": "Claude documentation."
+  },
+  {
+   "short": "Anthropic, Claude Agent SDK",
+   "text": "GitHub, anthropics/claude-agent-sdk-python."
+  }
+ ]
+}

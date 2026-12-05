@@ -1,0 +1,22 @@
+#!/bin/sh
+# Turns each presenter's raw recording (public/pres/raw/<id>.src, gitignored) into the clip the
+# presentation plays: their face cam cut out of the screen share, 30 fps, and the voice cleaned and
+# set to -16 LUFS so five different microphones sit at one level.
+set -e
+cd "$(dirname "$0")/../public/pres"
+crop() {
+  case "$1" in
+    ingrid|paetyn) echo "crop=244:244:1622:782,scale=488:488:flags=lanczos" ;;
+    vincent) echo "crop=236:156:1158:632,scale=472:312:flags=lanczos" ;;
+    *) echo "null" ;;
+  esac
+}
+for id in ${@:-tarushv ingrid paetyn vincent zykira}; do
+  AF="highpass=f=80,afftdn=nr=10:nf=-45"
+  M=$(ffmpeg -hide_banner -i raw/$id.src -map 0:a:0 -af "$AF,loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json" -f null - 2>&1 | sed -n '/^{/,/^}/p')
+  v() { echo "$M" | sed -n "s/.*\"$1\" : \"\(.*\)\".*/\1/p"; }
+  LN="loudnorm=I=-16:TP=-1.5:LRA=11:measured_I=$(v input_i):measured_TP=$(v input_tp):measured_LRA=$(v input_lra):measured_thresh=$(v input_thresh):offset=$(v target_offset):linear=true"
+  ffmpeg -v error -y -i raw/$id.src -map 0:v:0 -map 0:a:0 -vf "$(crop $id),fps=30,format=yuv420p" \
+    -c:v libx264 -crf 17 -preset medium -g 30 -af "$AF,$LN,aresample=48000" -ac 2 -c:a aac -b:a 192k -movflags +faststart $id.mp4
+  echo "$id done"
+done
