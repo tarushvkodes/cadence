@@ -65,22 +65,20 @@ const Header: React.FC<{ section: keyof typeof SECTIONS; question: string }> = (
 const Cover: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const a = rise(frame, 8, fps);
-  const b = rise(frame, 16, fps);
-  const c = rise(frame, 26, fps);
+  const a = rise(frame, 6, fps);
+  const b = rise(frame, 18, fps);
+  const c = rise(frame, 28, fps);
   return (
-    <div style={{ position: 'absolute', left: -30, bottom: 150, width: 780 }}>
-      <div style={{ ...card, background: 'rgba(255, 253, 249, 0.92)', padding: '40px 48px', opacity: a, transform: `translateY(${(1 - a) * 30}px)` }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 22 }}>
-          <Ring size={86} drawn={tween(frame, 8, 30, ease.out)} stroke={9} />
-          <div style={{ font: `500 92px/1 ${FONT.serif}`, letterSpacing: '-0.03em', color: C.ink }}>Cadence</div>
-        </div>
-        <div style={{ ...body(34, C.ink), marginTop: 18, opacity: b }}>Your week, in step with your cycle.</div>
-        <div style={{ ...body(23, C.ink3), marginTop: 22, opacity: c }}>
-          {Object.values(SPEAKERS)
-            .map((s) => s.name)
-            .join('  ·  ')}
-        </div>
+    <div style={{ height: STAGE.h, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 32, opacity: a, transform: `translateY(${(1 - a) * 30}px)` }}>
+        <Ring size={132} drawn={tween(frame, 4, 34, ease.out)} stroke={13} />
+        <div style={{ font: `500 156px/1 ${FONT.serif}`, letterSpacing: '-0.035em', color: C.ink }}>Cadence</div>
+      </div>
+      <div style={{ ...body(44, C.ink), marginTop: 34, opacity: b, transform: `translateY(${(1 - b) * 22}px)` }}>Your week, in step with your cycle.</div>
+      <div style={{ ...body(26, C.ink3), marginTop: 30, opacity: c, transform: `translateY(${(1 - c) * 16}px)` }}>
+        {Object.values(SPEAKERS)
+          .map((s) => s.name)
+          .join('  ·  ')}
       </div>
     </div>
   );

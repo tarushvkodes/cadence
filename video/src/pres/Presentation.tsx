@@ -119,38 +119,28 @@ const Callouts: React.FC<{ part: Talk; plan: PlanPart; rect: { x: number; y: num
 const TalkPart: React.FC<{ part: Talk; plan: PlanPart }> = ({ part, plan }) => {
   const frame = useCurrentFrame();
   const card = camRect(part.speaker);
-  const full = cueFrame(plan, part.fullUntil);
-  const m = full === null ? 1 : tween(frame, full - 4, 26, ease.inOut);
-  const rect = {
-    x: interpolate(m, [0, 1], [0, card.x]),
-    y: interpolate(m, [0, 1], [0, card.y]),
-    w: interpolate(m, [0, 1], [1920, card.w]),
-    h: interpolate(m, [0, 1], [1080, card.h]),
-  };
-  const enter = full === null ? rise(frame, 0, FPS) : 1;
+  const enter = rise(frame, 0, FPS);
   const exit = tween(frame, plan.dur - EDGE, EDGE, ease.in);
-  const pos = full !== null && m < 1 ? interpolate(m, [0, 1], [50, 52]) + '% 42%' : SPEAKERS[part.speaker].cam.pos;
   const cam = SPEAKERS[part.speaker].cam;
-  const zoom = 1 + ((cam.zoom ?? 1) - 1) * m;
   const beats = part.beats.map((b) => ({ ...b, at: cueFrame(plan, b.cue) as number }));
   return (
     <AbsoluteFill style={{ opacity: 1 - exit }}>
       <div
         style={{
           position: 'absolute',
-          left: rect.x,
-          top: rect.y,
-          width: rect.w,
-          height: rect.h,
-          borderRadius: 36 * m,
+          left: card.x,
+          top: card.y,
+          width: card.w,
+          height: card.h,
+          borderRadius: 36,
           overflow: 'hidden',
-          boxShadow: m > 0.02 ? SHADOW.window : 'none',
+          boxShadow: SHADOW.window,
           background: '#000',
           opacity: enter,
           transform: `scale(${0.94 + 0.06 * enter})`,
         }}
       >
-        <Spans src={`pres/${part.speaker}.mp4`} segments={plan.segments} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${zoom})`, transformOrigin: cam.focus ?? '50% 50%' }} />
+        <Spans src={`pres/${part.speaker}.mp4`} segments={plan.segments} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: cam.pos, transform: `scale(${cam.zoom ?? 1})`, transformOrigin: cam.focus ?? '50% 50%' }} />
       </div>
       {beats.map((b, i) => {
         const next = beats[i + 1]?.at ?? plan.dur;
@@ -165,8 +155,7 @@ const TalkPart: React.FC<{ part: Talk; plan: PlanPart }> = ({ part, plan }) => {
           </Sequence>
         );
       })}
-      {m > 0.98 ? <NameTag speaker={part.speaker} x={card.x} y={card.y + card.h + 22} w={card.w} at={full === null ? 6 : full + 22} /> : null}
-      {full !== null && m < 0.98 ? <NameTag speaker={part.speaker} x={80} y={60} w={420} at={10} /> : null}
+      <NameTag speaker={part.speaker} x={card.x} y={card.y + card.h + 22} w={card.w} at={6} />
       {part.section ? <SectionChip section={part.section} /> : null}
       <Callouts part={part} plan={plan} rect={card} />
       <Captions plan={plan} />

@@ -187,7 +187,7 @@ for (const part of PARTS) {
     const cues: Record<string, number> = {};
     const add = (c: string) => (cues[c] ??= out(find(ws, c, start, end).s));
     const walk = (v: unknown, key?: string): void => {
-      if (typeof v === 'string' && key && ['cue', 'until', 'strike', 'pick', 'reason', 'decide', 'fullUntil'].includes(key)) add(v);
+      if (typeof v === 'string' && key && ['cue', 'until', 'strike', 'pick', 'reason', 'decide'].includes(key)) add(v);
       else if (Array.isArray(v)) v.forEach((x) => walk(x));
       else if (v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => walk(x, k));
     };

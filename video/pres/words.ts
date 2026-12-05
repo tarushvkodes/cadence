@@ -1,6 +1,5 @@
 /**
- * Turns whisper's word timings for each presenter (pres/asr, large-v3-turbo, with the medium model
- * where turbo looped) into the caption words the presentation shows: src/pres/data/words.json.
+ * Turns whisper's word timings for each presenter (pres/asr, large-v3-turbo) into the caption words the presentation shows: src/pres/data/words.json.
  *
  * Captions follow what each person said. The only edits are the words whisper misheard, listed in
  * FIXES, each a phrase as whisper wrote it and the words actually spoken.
@@ -17,25 +16,16 @@ function read(file: string): Word[] {
   return t.map((x) => ({ w: x.text.trim(), s: x.offsets.from / 1000, e: x.offsets.to / 1000 })).filter((x) => x.w && !/^\[.*\]$/.test(x.w));
 }
 
-/** Turbo looped "what's known" over 87.5 to 95.6 s of Tarushv's take; the medium model heard it right. */
-function tarushv(): Word[] {
-  const turbo = read('L_tarushv.json');
-  const medium = read('tarushv.json');
-  const from = 87.5;
-  const to = 95.6;
-  const patch = medium.filter((x) => x.s >= 88.5 && x.s < 94.5).map((x) => ({ ...x, s: x.s - 0.3, e: x.e - 0.3 }));
-  const rest = turbo.filter((x) => x.s >= to);
-  /** The loop's last "what's known." shares a timestamp with the real "And" that follows it. */
-  return [...turbo.filter((x) => x.s < from), ...patch, ...rest.slice(rest.findIndex((x) => x.w === 'And'))];
-}
-
 const FIXES: Record<SpeakerId, [heard: string, said: string][]> = {
   tarushv: [
     ['Tarush,', 'Tarushv,'],
-    ['Kadence.', 'Cadence.'],
-    ['Thanks, Akira.', 'Thanks, Zykira.'],
-    ['Three good AI', 'Three, good AI'],
-    ['each time, And the answer', 'each time, and the answer'],
+    ['makes some itself.', 'makes them itself.'],
+    ['the evidence better.', 'Cadence better.'],
+    ['So we learned that we did a lot of things were harder', 'Two things were harder'],
+    ['actual Cloud', 'actual Claude'],
+    ['agent can write', "agent can't write"],
+    ["your face doesn't", "your phase doesn't"],
+    ["Outlook. It's the same", 'Outlook, the same'],
   ],
   ingrid: [
     ['Payton Puth,', 'Paetyn Puff,'],
@@ -85,7 +75,7 @@ function fix(words: Word[], heard: string, said: string): Word[] {
 }
 
 const SPEAKERS: Record<SpeakerId, () => Word[]> = {
-  tarushv,
+  tarushv: () => read('L_tarushv.json'),
   ingrid: () => read('L_ingrid.json'),
   paetyn: () => read('L_paetyn.json'),
   vincent: () => read('L_vincent.json'),

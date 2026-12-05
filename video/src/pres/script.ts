@@ -71,8 +71,6 @@ export type Part =
       section: SectionId | null;
       from: Cue;
       to: Cue;
-      /** The speaker fills the frame until this cue, then moves into a card beside the slides. */
-      fullUntil?: Cue;
       beats: Beat[];
       callouts?: Callout[];
     }
@@ -93,7 +91,6 @@ export const PARTS: Part[] = [
     section: null,
     from: 'Hey everyone',
     to: 'start with the problem.',
-    fullUntil: "So here's the plan.",
     beats: [
       { cue: 'Hey everyone', slide: { kind: 'cover' } },
       { cue: "So here's the plan.", slide: { kind: 'agenda', title: '6 parts, about 19 minutes', note: { cue: 'short film', text: 'The demo includes a short film.' } } },
@@ -450,9 +447,9 @@ export const PARTS: Part[] = [
         slide: {
           kind: 'split',
           title: 'What teaching it showed us',
-          left: { cue: 'The model reads text', label: 'Claude, the model', title: 'Reads text and asks for tools.', hue: 'luteal' },
-          right: { cue: 'But our code is what runs', label: 'Our code, the harness', title: 'Runs the tools, checks every draft, and applies only what the user approves.', hue: 'follicular' },
-          foot: { cue: 'So most of the work', text: 'Most of the work was the code around the model: the harness.' },
+          left: { cue: 'The model reads the text', label: 'Claude, the model', title: 'Reads text and asks for tools.', hue: 'luteal' },
+          right: { cue: 'But our code is what runs', label: 'Our code, the harness', title: 'Runs the tools, hands back the results, checks every draft, and applies only what the user approves.', hue: 'follicular' },
+          foot: { cue: 'which means most of the work', text: 'Most of the work was the code around the model: the harness.' },
         },
       },
       {
@@ -471,8 +468,8 @@ export const PARTS: Part[] = [
           kind: 'cards',
           title: 'Harder to explain than we expected',
           items: [
-            { cue: 'The first was why', title: 'Why answers vary', body: 'LLMs are non-deterministic. Each answer is generated fresh, not retrieved, so we recorded real sessions for the demo.', hue: 'luteal' },
-            { cue: 'The second was deciding', title: 'What it should never do', body: 'Limits took longer than features. Most of the design turned out to be limits.', hue: 'menstrual' },
+            { cue: 'The first was why', title: 'Why answers vary', body: 'LLMs are non-deterministic. Each answer is generated fresh, not pulled from a database. The film replays recorded sessions; the live clip runs Claude fresh.', hue: 'luteal' },
+            { cue: 'the second thing was deciding', title: 'What it should never do', body: 'Limits took longer than features. Most of the design turned out to be limits.', hue: 'menstrual' },
           ],
         },
       },
@@ -496,19 +493,19 @@ export const PARTS: Part[] = [
           kind: 'list',
           title: 'Three things to leave you with',
           items: [
-            { cue: 'Firstly,', title: 'Your phase doesn’t change what you’re capable of.', body: 'Cadence helps you plan around how you feel.', hue: 'menstrual' },
-            { cue: 'Second thing', title: 'An agent is a model that uses tools in a loop, with a harness.', body: 'That’s what lets it work on your real week.', hue: 'ovulatory' },
-            { cue: 'Three, good AI', title: 'Good AI suggests. You decide.', body: 'Especially with something as personal as your health.', hue: 'follicular' },
+            { cue: 'First, your phase', title: 'Your phase doesn’t change what you’re capable of.', body: 'Cadence helps you plan around how you feel.', hue: 'menstrual' },
+            { cue: 'Second, an agent', title: 'An agent is a model that uses tools in a loop, with a harness.', body: 'That’s what lets it work on your real week.', hue: 'ovulatory' },
+            { cue: 'Third, good AI', title: 'Good AI suggests. You decide.', body: 'Especially with something as personal as your health.', hue: 'follicular' },
           ],
         },
       },
       { cue: 'So, thanks for watching.', slide: { kind: 'thanks', link: GITHUB } },
     ],
     callouts: [
-      { cue: 'The model reads text', until: 'Next, our understanding', topic: 'Tool use', body: 'The model only asks for a tool. The harness runs it and hands the result back as context.' },
-      { cue: 'The second was deciding', until: 'Now with more time', topic: 'Guardrails and threat modeling', body: 'We listed what could go wrong first, then built limits into code: no writes, fixed events locked, red flags sent to care.' },
+      { cue: 'The model reads the text', until: 'Next, our understanding', topic: 'Tool use', body: 'The model only asks for a tool. The harness runs it and hands the result back as context.' },
+      { cue: 'the second thing was deciding', until: 'Now with more time', topic: 'Guardrails and threat modeling', body: 'We listed what could go wrong first, then built limits into code: no writes, fixed events locked, red flags sent to care.' },
       { cue: 'most of the design turned out to be limits', until: 'Now with more time', topic: 'Prompt injection', body: 'Even a manipulated prompt can only draft suggestions. Nothing changes until the user approves.' },
-      { cue: 'Second thing', until: 'Three, good AI', topic: 'Agents and context', body: 'Each pass of the loop adds tool results to the model’s context, so it answers from your real data.' },
+      { cue: 'Second, an agent', until: 'Third, good AI', topic: 'Agents and context', body: 'Each pass of the loop adds tool results to the model’s context, so it answers from your real data.' },
     ],
   },
   { kind: 'sources', id: 'sources', seconds: 6 },

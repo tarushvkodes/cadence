@@ -21,8 +21,14 @@ SPOKEN = {
     'Claude': 'CLAWD', 'HIIT': 'HIT', 'SDK': 'ESS DEE KAY', 'PCOS': 'PEE SEE OH ESS', 'FTC': 'EFF TEE SEE',
     'LLMs': 'ELL ELL EMS', 'AI': 'AY EYE', 'ChatGPT': 'CHAT GEE PEE TEE', 'Vite': 'VEET', 'Flo': 'FLOW',
     '102': 'ONE HUNDRED TWO', '75%': 'SEVENTY FIVE PERCENT', '13%': 'THIRTEEN PERCENT', '21%': 'TWENTY ONE PERCENT',
-    '8': 'EIGHT', '6': 'SIX', '10': 'TEN', '17': 'SEVENTEEN', '18': 'EIGHTEEN', '25': 'TWENTY FIVE', '27': 'TWENTY SEVEN',
+    '8': 'EIGHT', '6': 'SIX', '10': 'TEN', '17': 'SEVENTEEN', '18': 'EIGHTEEN', '19': 'NINETEEN', '25': 'TWENTY FIVE', '27': 'TWENTY SEVEN',
     '28': 'TWENTY EIGHT', '2021': 'TWENTY TWENTY ONE', '988': 'NINE EIGHT EIGHT', '5.5': 'FIVE POINT FIVE',
+}
+
+# Words the aligner places with no evidence, set by hand from a letter-by-letter decode of the audio
+# (wav2vec2 large). Keyed by speaker, word and whisper's start rounded to the second.
+PINS = {
+    ('vincent', 'it.', 120): (120.01, 120.25),
 }
 
 bundle = torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H
@@ -76,7 +82,12 @@ def align(speaker, words):
     out = []
     for i, w in enumerate(words):
         g = got[i]
-        out.append({'w': w['w'], 's': round(g['s'], 3), 'e': round(g['e'], 3), 'c': round(float(np.mean(g['c'])), 2)})
+        c = float(np.mean(g['c']))
+        s, e = g['s'], g['e']
+        pin = PINS.get((speaker, w['w'], round(w['s'])))
+        if pin:
+            s, e = pin
+        out.append({'w': w['w'], 's': round(s, 3), 'e': round(e, 3), 'c': round(c, 2)})
     return out
 
 
